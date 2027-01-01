@@ -1,0 +1,196 @@
+1/4 • Checking saved outputs, folds, IDs and training lists
+All six inputs and the SIPaKMeD cohort verified.
+3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+numpy 2.1.3
+pandas 2.3.3
+torch 2.11.0+cpu
+scipy 1.16.3
+sklearn 1.6.1
+matplotlib 3.10.0
+cv2 4.14.0
+
+2/4 • Matching original images to saved prediction rows
+Preparing riva images for cards and look-alike checks.
+Start prep-riva
+RIVA labels merged: 15215 cells, 734 ties left out. Same cells and folds as in the fixed list
+RIVA 15215 cells 959 photos 111 patients. No patient is in two folds.
+Done prep-riva in 0.9 min
+Preparing apc images for cards and look-alike checks.
+Start prep-apc
+APCData file: 2121 files. Folders: ['APCData cervical cytology cells', 'APCData cervical cytology cells/APCData_YOLO', 'APCData cervical cytology cells/APCData_YOLO/images', 'APCData cervical cytology cells/APCData_YOLO/labels', 'APCData cervical cytology cells/APCData_points', 'APCData cervical cytology cells/APCData_points/images', 'APCData cervical cytology cells/APCData_points/labels', 'APCData cervical cytology cells/APCData_points/labels/csv', 'APCData cervical cytology cells/APCData_points/labels/json']
+APCData: 425 pictures, 425 csv files with cells, 425 pictures matched
+APCData: cells listed twice and used once: 0
+APCData: rows 3579 without a picture 0 without one of the six classes 0 ['ASC-H', 'ASC-US', 'HSIL', 'LSIL', 'Negative', 'SCC']
+APCData: 99.9% of the points lie in a box of the second label set with the same number, 19.2% in the boxes of another picture (425 pictures compared)
+APC split SHA256 d33e28f4b75f87afee47bf5d86f38fbe2edb4a18bc4b4231e02c224c434e88f8
+Grouping source: filename | units: 82
+label  ASC-H  ASC-US  HSIL  LSIL  Negative for intraepithelial lesion  SCC
+fold
+0         59     112   140   148                                  619  118
+1         59     112   139   148                                  731    1
+2         60     112   140   148                                  726    7
+      cells  photos  units
+fold
+0      1196     142     27
+1      1190     139     27
+2      1193     144     28
+PASS: 0 overlapping grouping units. No photograph fallback.
+APCData: the median nucleus is 1.42 times as wide as on RIVA (32.0 pixels there, 867 nuclei measured). Crop width 256 pixels
+APCData 3579 cells 425 photos 82 filename groups kept apart {'Negative for intraepithelial lesion': np.int64(2076), 'LSIL': np.int64(444), 'HSIL': np.int64(419), 'ASC-US': np.int64(336), 'ASC-H': np.int64(178), 'SCC': np.int64(126)}
+Done prep-apc in 2.7 min
+Preparing sip images for cards and look-alike checks.
+SIPaKMeD original images verified 0 / 4024
+SIPaKMeD original images verified 500 / 4024
+SIPaKMeD original images verified 1000 / 4024
+SIPaKMeD original images verified 1500 / 4024
+SIPaKMeD original images verified 2000 / 4024
+SIPaKMeD original images verified 2500 / 4024
+SIPaKMeD original images verified 3000 / 4024
+SIPaKMeD original images verified 3500 / 4024
+SIPaKMeD original images verified 4000 / 4024
+All 4,024 BMP checksums, dimensions, cell IDs, labels, groups and folds verified.
+The 372 historical cells are excluded from scoring and display.
+Differences from training: data_sha. See sip/visual_audit.json.
+Resized RGB bytes differ. Cards and image similarity review use this rebuild. Scores use the saved predictions.
+3/4 • Computing full experiments, tables, stability and explanations
+riva cells 15215 complete runs [42, 137, 2026]
+apc cells 3579 complete runs [42, 137, 2026]
+small cells 15215 complete runs [42]
+Fitting second stage riva fold 1, model set 1
+Fitting second stage riva fold 2, model set 2
+Fitting second stage riva fold 3, model set 3
+Fitting second stage apc fold 1, model set 4
+Fitting second stage apc fold 2, model set 5
+Fitting second stage apc fold 3, model set 6
+Fitting second stage small fold 1, model set 7
+Fitting second stage small fold 2, model set 8
+Fitting second stage small fold 3, model set 9
+Completed main models | 460 ledger rows
+Completed all comparisons | 796 ledger rows
+Trained on RIVA, tested on APCData: reader 66.08, CytoMenu 66.47
+Fitting second stage riva fold 1, model set 10
+Fitting second stage riva fold 2, model set 11
+Fitting second stage riva fold 3, model set 12
+Fitting second stage apc fold 1, model set 13
+Fitting second stage apc fold 2, model set 14
+Fitting second stage apc fold 3, model set 15
+Completed transfer, combined reader and controls | 915 ledger rows
+Stability riva, fold 1 of 3
+  Testing removals in photo 1/297
+  Testing removals in photo 76/297
+  Testing removals in photo 151/297
+  Testing removals in photo 226/297
+Stability riva, fold 2 of 3
+  Testing removals in photo 1/348
+  Testing removals in photo 76/348
+  Testing removals in photo 151/348
+  Testing removals in photo 226/348
+  Testing removals in photo 301/348
+Stability riva, fold 3 of 3
+  Testing removals in photo 1/314
+  Testing removals in photo 76/314
+  Testing removals in photo 151/314
+  Testing removals in photo 226/314
+  Testing removals in photo 301/314
+Stability apc, fold 1 of 3
+  Testing removals in photo 1/142
+  Testing removals in photo 76/142
+Stability apc, fold 2 of 3
+  Testing removals in photo 1/139
+  Testing removals in photo 76/139
+Stability apc, fold 3 of 3
+  Testing removals in photo 1/144
+  Testing removals in photo 76/144
+Completed stability and reader analysis | 994 ledger rows
+Rendering explanations
+RIVA explained, 6048 cells
+APCData explained, 3579 cells
+SIPaKMeD explained, 3652 cells
+
+LEAKAGE CHECK
+                                                                        check found                      result
+                                     RIVA: patients in both training and test     0                        PASS
+                                  RIVA: photographs in both training and test     0                        PASS
+                                RIVA: cells with a look-alike in another fold     0                        PASS
+   RIVA: second stage learned only from networks that never saw the test fold   yes                        PASS
+                           APCData: filename groups in both training and test     0                        PASS
+                               APCData: photographs in both training and test     0                        PASS
+                             APCData: cells with a look-alike in another fold    17 SEE THE RESULT WITHOUT THEM
+APCData: second stage learned only from networks that never saw the test fold   yes                        PASS
+                              SIPaKMeD: photographs in both training and test     0                        PASS
+                              SIPaKMeD: photographs in both training and test     0                        PASS
+                            SIPaKMeD: cells with a look-alike in another fold   241 SEE THE RESULT WITHOUT THEM
+                 Networks whose real training list was compared with the plan    78                        PASS
+                                      Networks with a different training list     0                        PASS
+WORKED CALCULATIONS. Every value below was computed in this run from the saved answers of the networks.
+
+===== RIVA: 15,215 cells in 959 photographs
+1. Accuracy
+   Reader alone: 10,787 right of 15,215 = 70.90%
+   CytoMenu:     10,844 right of 15,215 = 71.27%
+   Gain: 260 errors corrected - 203 right answers lost = +57 cells; +57 / 15,215 = +0.37 points; 95% interval -0.21 to +0.98 from 5,000 redraws of 111 patients
+   Cells that differ from their photograph: 3,146. Reader right on 1,612, CytoMenu on 1,594: -0.57 points
+   Abnormal cells called normal: reader 1,470, CytoMenu 1,470 of 4,735
+2. How strongly are errors shared within a photograph?
+   Error of a cell = its class probabilities minus its label, centered per class
+   Pairs of cells in the same photograph: 364,590 (each pair counted in both orders)
+   Mean product of the errors of such a pair: 63,904.2 / 364,590 = 0.1753
+   Mean squared error of one cell: 5,908.8 / 15,215 = 0.3884
+   Shared error = 0.1753 / 0.3884 = 0.45
+3. What are the other cells worth? (design effect, Kish 1965: n / (1 + (n - 1) x shared error))
+   30 neighbors: 30 / (1 + 29 x 0.451) = 30 / 14.09 = 2.1 independent cells
+   Whole collection: this formula for each of the 959 photographs, summed = 1,879 independent cells
+   Stricter: part of this comes only from the classes, because cells of one class make similar errors. After the mean error of each class is taken out: 0.36, so 30 neighbors are worth 2.6
+4. Wrong answers that name an absent class
+   2,354 of 4,428 wrong answers = 53.2%
+5. If the classes of each photograph were known
+   11,777 right of 15,215 = 77.40%
+
+===== APCData: 3,579 cells in 425 photographs
+1. Accuracy
+   Reader alone: 2,614 right of 3,579 = 73.04%
+   CytoMenu:     2,645 right of 3,579 = 73.90%
+   Gain: 100 errors corrected - 69 right answers lost = +31 cells; +31 / 3,579 = +0.87 points; 95% interval -0.25 to +2.15 from 5,000 redraws of 82 filename groups
+   Cells that differ from their photograph: 1,378. Reader right on 847, CytoMenu on 864: +1.23 points
+   Abnormal cells called normal: reader 36, CytoMenu 36 of 1,503
+2. How strongly are errors shared within a photograph?
+   Error of a cell = its class probabilities minus its label, centered per class
+   Pairs of cells in the same photograph: 35,538 (each pair counted in both orders)
+   Mean product of the errors of such a pair: 3,897.6 / 35,538 = 0.1097
+   Mean squared error of one cell: 1,189.4 / 3,579 = 0.3323
+   Shared error = 0.1097 / 0.3323 = 0.33
+3. What are the other cells worth? (design effect, Kish 1965: n / (1 + (n - 1) x shared error))
+   30 neighbors: 30 / (1 + 29 x 0.330) = 30 / 10.57 = 2.8 independent cells
+   Whole collection: this formula for each of the 425 photographs, summed = 981 independent cells
+   Stricter: part of this comes only from the classes, because cells of one class make similar errors. After the mean error of each class is taken out: 0.19, so 30 neighbors are worth 4.5
+4. Wrong answers that name an absent class
+   767 of 965 wrong answers = 79.5%
+5. If the classes of each photograph were known
+   3,294 right of 3,579 = 92.04%
+
+===== Experts on RIVA
+   The same formula. Error of an expert = the own label minus the mean label of the other experts on the same cell
+   Expert 1: shared error 0.28; after shuffling the cells among photographs 0.00
+   Expert 2: shared error 0.35; after shuffling the cells among photographs 0.00
+   Expert 3: shared error 0.35; after shuffling the cells among photographs 0.00
+   Expert 4: shared error 0.29; after shuffling the cells among photographs 0.00
+
+For every other number see results_ledger.csv: column how says the formula, column code the function, column input_files the data.
+The CytoMenu class gives the same answers as the tables
+Rule fixed before the run: the interval of the gain lies above 0 and cells that differ lose less than 2 points.
+RIVA: gain +0.37 [-0.21, +0.98], cells that differ -0.57 [-1.79, +0.53]. NOT PASSED
+APCData: gain +0.87 [-0.25, +2.15], cells that differ +1.23 [-0.51, +2.99]. NOT PASSED
+RIVA (small reader): gain +2.41 [+1.21, +3.93], cells that differ +2.67 [-0.03, +6.18]. PASSED
+origin
+trained in this run                         1192
+trained in the notebook of that model         41
+counted from the released labels              20
+computed from the released expert labels      12
+made-up photographs, stability.py              3
+waiting                                        2
+1270 results in the ledger, 562 numbers for the text, 2 still waiting for a run
+4/4 • Checking results before saving
+Review flagged image similarities in leakage_check.csv.
+Review sip/visual_audit.json for rebuilt image differences: ['data_sha']
+Verified all main outputs. Pending optional macros: 2
+Elapsed minutes: 25.2

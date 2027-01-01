@@ -1,0 +1,26 @@
+{
+  "original_bmp_verified": 4024,
+  "development": 3652,
+  "expected": {
+    "annotation_sha": "b17fb56546ce0e8f8b5480c16bb5be6e0cc11b7849596cc28ccf01030c157093",
+    "data_sha": "d8312d4604821490125ad14d427deaa4515a7b627c1aa4869dd74fe589b580fb",
+    "labels_sha": "4f8e5f710661d7d85947f508d7c9e898d3a62051ff2e130e338f0e2612f595e7",
+    "keys_sha": "64b7af2118b453dbced1aca6dcadf6f3709d4b0a27d5aa70c5275e27986ff6f3"
+  },
+  "rebuilt": {
+    "annotation_sha": "b17fb56546ce0e8f8b5480c16bb5be6e0cc11b7849596cc28ccf01030c157093",
+    "data_sha": "dd8158e2571a18c8c7fc26f5f6c151f9a21b4e905acfce5fcdf2e9a7bcfaca4e",
+    "labels_sha": "4f8e5f710661d7d85947f508d7c9e898d3a62051ff2e130e338f0e2612f595e7",
+    "keys_sha": "64b7af2118b453dbced1aca6dcadf6f3709d4b0a27d5aa70c5275e27986ff6f3"
+  },
+  "different": [
+    "data_sha"
+  ],
+  "show_contours": true,
+  "notes": [
+    "All 4,024 BMP checksums, dimensions, cell IDs, labels, groups and folds verified.",
+    "The 372 historical cells are excluded from scoring and display.",
+    "Differences from training: data_sha. See sip/visual_audit.json.",
+    "Resized RGB bytes differ. Cards and image similarity review use this rebuild. Scores use the saved predictions."
+  ]
+}

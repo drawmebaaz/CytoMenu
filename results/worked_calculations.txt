@@ -1,0 +1,54 @@
+WORKED CALCULATIONS. Every value below was computed in this run from the saved answers of the networks.
+
+===== RIVA: 15,215 cells in 959 photographs
+1. Accuracy
+   Reader alone: 10,787 right of 15,215 = 70.90%
+   CytoMenu:     10,844 right of 15,215 = 71.27%
+   Gain: 260 errors corrected - 203 right answers lost = +57 cells; +57 / 15,215 = +0.37 points; 95% interval -0.21 to +0.98 from 5,000 redraws of 111 patients
+   Cells that differ from their photograph: 3,146. Reader right on 1,612, CytoMenu on 1,594: -0.57 points
+   Abnormal cells called normal: reader 1,470, CytoMenu 1,470 of 4,735
+2. How strongly are errors shared within a photograph?
+   Error of a cell = its class probabilities minus its label, centered per class
+   Pairs of cells in the same photograph: 364,590 (each pair counted in both orders)
+   Mean product of the errors of such a pair: 63,904.2 / 364,590 = 0.1753
+   Mean squared error of one cell: 5,908.8 / 15,215 = 0.3884
+   Shared error = 0.1753 / 0.3884 = 0.45
+3. What are the other cells worth? (design effect, Kish 1965: n / (1 + (n - 1) x shared error))
+   30 neighbors: 30 / (1 + 29 x 0.451) = 30 / 14.09 = 2.1 independent cells
+   Whole collection: this formula for each of the 959 photographs, summed = 1,879 independent cells
+   Stricter: part of this comes only from the classes, because cells of one class make similar errors. After the mean error of each class is taken out: 0.36, so 30 neighbors are worth 2.6
+4. Wrong answers that name an absent class
+   2,354 of 4,428 wrong answers = 53.2%
+5. If the classes of each photograph were known
+   11,777 right of 15,215 = 77.40%
+
+===== APCData: 3,579 cells in 425 photographs
+1. Accuracy
+   Reader alone: 2,614 right of 3,579 = 73.04%
+   CytoMenu:     2,645 right of 3,579 = 73.90%
+   Gain: 100 errors corrected - 69 right answers lost = +31 cells; +31 / 3,579 = +0.87 points; 95% interval -0.25 to +2.15 from 5,000 redraws of 82 filename groups
+   Cells that differ from their photograph: 1,378. Reader right on 847, CytoMenu on 864: +1.23 points
+   Abnormal cells called normal: reader 36, CytoMenu 36 of 1,503
+2. How strongly are errors shared within a photograph?
+   Error of a cell = its class probabilities minus its label, centered per class
+   Pairs of cells in the same photograph: 35,538 (each pair counted in both orders)
+   Mean product of the errors of such a pair: 3,897.6 / 35,538 = 0.1097
+   Mean squared error of one cell: 1,189.4 / 3,579 = 0.3323
+   Shared error = 0.1097 / 0.3323 = 0.33
+3. What are the other cells worth? (design effect, Kish 1965: n / (1 + (n - 1) x shared error))
+   30 neighbors: 30 / (1 + 29 x 0.330) = 30 / 10.57 = 2.8 independent cells
+   Whole collection: this formula for each of the 425 photographs, summed = 981 independent cells
+   Stricter: part of this comes only from the classes, because cells of one class make similar errors. After the mean error of each class is taken out: 0.19, so 30 neighbors are worth 4.5
+4. Wrong answers that name an absent class
+   767 of 965 wrong answers = 79.5%
+5. If the classes of each photograph were known
+   3,294 right of 3,579 = 92.04%
+
+===== Experts on RIVA
+   The same formula. Error of an expert = the own label minus the mean label of the other experts on the same cell
+   Expert 1: shared error 0.28; after shuffling the cells among photographs 0.00
+   Expert 2: shared error 0.35; after shuffling the cells among photographs 0.00
+   Expert 3: shared error 0.35; after shuffling the cells among photographs 0.00
+   Expert 4: shared error 0.29; after shuffling the cells among photographs 0.00
+
+For every other number see results_ledger.csv: column how says the formula, column code the function, column input_files the data.

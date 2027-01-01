@@ -1,0 +1,5 @@
+kind,cell,sentence
+Corrected by the photo,a02699,"Abnormal (99%), mostly because of the ring around the nucleus and the surroundings. Kind: ASC-H (31%). The attention adds most (+28 points). ASC-H is present on this photograph with 1% probability. The cell alone looked like HSIL. The other cell that helps most is a02701."
+"Right, abnormal",a02018,"Abnormal (100%), mostly because of the surroundings and the outer cell. Kind: ASC-H (34%). The surroundings adds most (+21 points). ASC-H is present on this photograph with 30% probability. The other cell that helps most is a02019."
+"Right, normal",a03310,"Normal (86%), mostly because of the outer cell and the surroundings. Kind: NILM (100%). NILM is present on this photograph with 100% probability."
+Made wrong by the photo,a02410,"Abnormal (100%), mostly because of the surroundings and the outer cell. Kind: ASC-H (48%). The menu adds most (+26 points). ASC-H is present on this photograph with 65% probability. The cell alone looked like HSIL. The other cell that helps most is a02408."

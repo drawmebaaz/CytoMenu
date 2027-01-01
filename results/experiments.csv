@@ -1,0 +1,29 @@
+experiment,question,data,split_and_runs,input_files
+E0,Could a test cell have been known before?,all,training lists of all networks; look-alike cells across folds,"cohort files, *.json, pictures"
+E1,Which cells are used?,"RIVA, APCData, SIPaKMeD",fixed folds,"the released labels, read in this run"
+E2,How good is the reader alone?,"RIVA, APCData","3 folds; patients apart (RIVA), filename groups apart (APCData); runs 42, 137, 2026","riva/, apc/reader_*.npz"
+E3,Do cells of one photograph share errors?,"RIVA, APCData",same answers as E2,same as E2
+E4,Do blinded experts share errors too?,"RIVA, cells labeled by three or more experts",no model,riva_labels.csv: every mark of every expert
+E5,What do wrong answers get wrong?,"RIVA, APCData",same answers as E2,same as E2
+E6,What does the two-question rule change?,"RIVA, APCData",same answers as E2; everything learned on the other two folds,same as E2
+E7,Where does the gain come from? Controls and settings,"RIVA, APCData",same answers as E2,same as E2
+E8,How does CytoIO do on the same cells?,RIVA,"run 42, same folds","riva/reader_*_42.npz, riva/cell_*_42.npz, riva/plain_*_42.npz"
+E9,"How well are the five SIPaKMeD cell types told apart, and can this data test a photograph rule?",SIPaKMeD development cells,"3 folds, photographs apart, runs 42, 137, 2026",sip/reader_*.npz
+E10,What does a random split do to the score?,RIVA,"3 folds, cells split at random, run 42",rivarandom/reader_*.npz
+E11,Does the rule depend on a strong reader?,"RIVA, small reader (EfficientNet-Lite0)","3 folds, patients apart, 1 run",riva/small_photo_*.npz
+E12,Can training remove shared errors?,"RIVA, small reader","fold 1 only, 1 run","riva/small_photo_0.npz, small_share_0.npz, small_twin_0.npz"
+E13,How do published models do on exactly our folds?,"RIVA, APCData",same folds and cells as E2; recipe of each paper,"paper_*.npz in riva/, apc/, sip/, from the notebooks of the published models"
+E14,Does CytoMenu help other networks?,"RIVA, APCData",same answers as E13; everything learned on the other two folds,same as E13
+E15,What does each answer rest on?,"RIVA, APCData, SIPaKMeD",same readers as E2 and E9; exact shares,"parts_*.npz, reader_*.npz"
+E16,Are the explanations right?,"the same, and cells drawn by the computer","smoothing one part, removing helpful cells, comparing three runs, known answers","parts_*.npz, known/parts_0_42.npz"
+E17,Does it work on another kind of slide without retraining?,"trained on RIVA, tested on APCData","nine readers and CytoMenu fitted on RIVA only; ENDO counts as NILM, because APCData has no ENDO",apc/from_riva_*.npz
+E18,Does training on all data together help?,"RIVA, APCData","one reader for all, same folds, run 42",all/reader_*_42.npz
+E19,What if cells are found imperfectly?,"RIVA, APCData","moved points (RIVA, run 42); part of the other cells missing","riva/shift_*_42.npz, reader_*.npz"
+E20,Does the order of learning matter?,"RIVA, APCData","second stage learned from readers that never saw the test fold, and the simple way",*nest*/reader_*_42.npz
+E21,How does it compare with human experts?,"RIVA, cells labeled by three or more experts",each expert and the model against the majority of the other experts,"riva_labels.csv, riva/reader_*.npz"
+E22,What does each part of the reader add?,"RIVA, APCData, SIPaKMeD",same folds,"probe_*.npz, plain_*.npz, reader_*.npz"
+E23,"Are the probabilities honest, and when does the photograph help?","RIVA, APCData",same answers as E2,same as E2
+E24,How fast is it?,RIVA,this machine,speed.json
+E25,Can one kind of abnormality still outvote another? What does a second guarantee cost?,"RIVA, APCData",same answers as E6,same as E2
+E26,Is a change less reliable when the old and the new kind are both present?,"RIVA, APCData",same answers as E6,same as E2
+E27,How many other cells would have to be missing before the answer changes?,"RIVA, APCData",same answers as E6; every way to miss one or two cells; proven limits for the menu,same as E2

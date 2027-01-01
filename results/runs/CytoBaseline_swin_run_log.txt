@@ -1,0 +1,139 @@
+APC v3 | filename-derived groups | SHA256 d33e28f4b75f87afee47bf5d86f38fbe2edb4a18bc4b4231e02c224c434e88f8
+run started 2026-12-31 13:32 UTC
+python 3.13.16
+torch 2.11.0+cu130
+numpy 2.1.3
+pandas 2.3.3
+scipy 1.16.3
+sklearn 1.6.1
+timm 1.0.30
+cv2 4.14.0
+GPUs ['Tesla T4', 'Tesla T4']
+
+Jobs already finished: 0
+
+##### RIVA: read the data: 1 jobs, 0.0 h so far, 2026-12-31 13:33 UTC
+[0] Start prep-riva
+[0] RIVA labels merged: 15215 cells, 734 ties left out. Same cells and folds as in the fixed list
+[0] RIVA 15215 cells 959 photos 111 patients. No patient is in two folds.
+[0] Done prep-riva in 1.2 min
+
+##### Swin transformer + Grad-CAM on RIVA: 3 jobs, 0.0 h so far, 2026-12-31 13:34 UTC
+[1] Start paper-riva-swin-0
+[0] Start paper-riva-swin-1
+[0] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0] Swin transformer + Grad-CAM, riva, fold 2: accuracy 67.78, 26.1 min
+[0] Done paper-riva-swin-1 in 26.1 min
+[0] Start paper-riva-swin-2
+[1] Swin transformer + Grad-CAM, riva, fold 1: accuracy 67.28, 26.2 min
+[1] Done paper-riva-swin-0 in 26.3 min
+[0] Swin transformer + Grad-CAM, riva, fold 3: accuracy 69.66, 27.0 min
+[0] Done paper-riva-swin-2 in 27.0 min
+
+##### RIVA, cells split at random: read the data: 1 jobs, 0.9 h so far, 2026-12-31 14:27 UTC
+[0] Start prep-rivarandom
+[0] Done prep-rivarandom in 0.0 min
+
+##### Swin transformer + Grad-CAM on RIVA, cells split at random: 3 jobs, 0.9 h so far, 2026-12-31 14:27 UTC
+[1] Start paper-rivarandom-swin-0
+[0] Start paper-rivarandom-swin-1
+[1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1] Swin transformer + Grad-CAM, rivarandom, fold 1: accuracy 84.54, 25.6 min
+[1] Done paper-rivarandom-swin-0 in 25.7 min
+[1] Start paper-rivarandom-swin-2
+[0] Swin transformer + Grad-CAM, rivarandom, fold 2: accuracy 83.40, 25.8 min
+[0] Done paper-rivarandom-swin-1 in 25.9 min
+[1] Swin transformer + Grad-CAM, rivarandom, fold 3: accuracy 82.98, 26.4 min
+[1] Done paper-rivarandom-swin-2 in 26.4 min
+
+##### APCData: read the data: 1 jobs, 1.8 h so far, 2026-12-31 15:19 UTC
+[0] Start prep-apc
+[0] APCData file: 2121 files. Folders: ['APCData cervical cytology cells', 'APCData cervical cytology cells/APCData_YOLO', 'APCData cervical cytology cells/APCData_YOLO/images', 'APCData cervical cytology cells/APCData_YOLO/labels', 'APCData cervical cytology cells/APCData_points', 'APCData cervical cytology cells/APCData_points/images', 'APCData cervical cytology cells/APCData_points/labels', 'APCData cervical cytology cells/APCData_points/labels/csv', 'APCData cervical cytology cells/APCData_points/labels/json']
+[0] APCData: 425 pictures, 425 csv files with cells, 425 pictures matched
+[0] APCData: cells listed twice and used once: 0
+[0] APCData: rows 3579 without a picture 0 without one of the six classes 0 ['ASC-H', 'ASC-US', 'HSIL', 'LSIL', 'Negative', 'SCC']
+[0] APCData: 99.9% of the points lie in a box of the second label set with the same number, 19.2% in the boxes of another picture (425 pictures compared)
+[0] APC split SHA256 d33e28f4b75f87afee47bf5d86f38fbe2edb4a18bc4b4231e02c224c434e88f8
+[0] Grouping source: filename | units: 82
+[0] label  ASC-H  ASC-US  HSIL  LSIL  Negative for intraepithelial lesion  SCC
+[0] fold
+[0] 0         59     112   140   148                                  619  118
+[0] 1         59     112   139   148                                  731    1
+[0] 2         60     112   140   148                                  726    7
+[0]       cells  photos  units
+[0] fold
+[0] 0      1196     142     27
+[0] 1      1190     139     27
+[0] 2      1193     144     28
+[0] PASS: 0 overlapping grouping units. No photograph fallback.
+[0] APCData: the median nucleus is 1.42 times as wide as on RIVA (32.0 pixels there, 867 nuclei measured). Crop width 256 pixels
+[0] APCData 3579 cells 425 photos 82 filename groups kept apart {'Negative for intraepithelial lesion': np.int64(2076), 'LSIL': np.int64(444), 'HSIL': np.int64(419), 'ASC-US': np.int64(336), 'ASC-H': np.int64(178), 'SCC': np.int64(126)}
+[0] Done prep-apc in 2.6 min
+
+##### Swin transformer + Grad-CAM on APCData: 3 jobs, 1.8 h so far, 2026-12-31 15:22 UTC
+[0] Start paper-apc-swin-0
+[1] Start paper-apc-swin-1
+[1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0] Swin transformer + Grad-CAM, apc, fold 1: accuracy 63.55, 6.1 min
+[0] Done paper-apc-swin-0 in 6.1 min
+[0] Start paper-apc-swin-2
+[0] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1] Swin transformer + Grad-CAM, apc, fold 2: accuracy 74.87, 6.2 min
+[1] Done paper-apc-swin-1 in 6.2 min
+[0] Swin transformer + Grad-CAM, apc, fold 3: accuracy 71.67, 6.4 min
+[0] Done paper-apc-swin-2 in 6.4 min
+
+##### SIPaKMeD: read the data: 1 jobs, 2.0 h so far, 2026-12-31 15:34 UTC
+[0] Start prep-sip
+[0] Verified cohort 3652 372 {'annotation_sha': 'b17fb56546ce0e8f8b5480c16bb5be6e0cc11b7849596cc28ccf01030c157093', 'data_sha': 'd8312d4604821490125ad14d427deaa4515a7b627c1aa4869dd74fe589b580fb', 'labels_sha': '4f8e5f710661d7d85947f508d7c9e898d3a62051ff2e130e338f0e2612f595e7', 'keys_sha': '64b7af2118b453dbced1aca6dcadf6f3709d4b0a27d5aa70c5275e27986ff6f3'}
+[0] UniCAS downloaded and checked
+[0] Done prep-sip in 14.8 min
+
+##### Swin transformer + Grad-CAM on SIPaKMeD: 3 jobs, 2.3 h so far, 2026-12-31 15:49 UTC
+[1] Start paper-sip-swin-0
+[0] Start paper-sip-swin-1
+[0] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1] Swin transformer + Grad-CAM, sip, fold 1: accuracy 97.03, 6.1 min
+[1] Done paper-sip-swin-0 in 6.1 min
+[1] Start paper-sip-swin-2
+[0] Swin transformer + Grad-CAM, sip, fold 2: accuracy 95.61, 6.6 min
+[0] Done paper-sip-swin-1 in 6.6 min
+[1] Swin transformer + Grad-CAM, sip, fold 3: accuracy 94.89, 6.2 min
+[1] Done paper-sip-swin-2 in 6.2 min
+
+##### Results
+[0] Swin transformer + Grad-CAM
+[0]                           data  cells  accuracy   low  high  macro_F1  mean_recall  one_vs_rest_accuracy  abnormal_called_normal             folds
+[0]           RIVA, patients apart  15215     68.24 62.90 72.89     30.08        28.50                 90.92                  2156.0 67.28 67.78 69.66
+[0] APCData, filename groups apart   3579     70.02 65.61 74.90     39.25        39.08                 90.01                    85.0 63.55 74.87 71.67
+[0]    RIVA, cells split at random  15215     83.64 83.06 84.24     66.23        63.14                 95.33                  1129.0 84.54 83.40 82.98
+[0]    SIPaKMeD, photographs apart   3652     95.84 94.79 96.80     95.85        95.83                 98.34                     NaN 97.03 95.61 94.89
+[0]                           data                                kind  cells  recall  precision
+[0]           RIVA, patients apart                                ASCH    255     2.0        2.4
+[0]           RIVA, patients apart                               ASCUS    173     0.0        0.0
+[0]           RIVA, patients apart                                  CA   1302    24.5       42.1
+[0]           RIVA, patients apart                                ENDO    740    24.1       44.6
+[0]           RIVA, patients apart                                HSIL   1272    28.7       29.0
+[0]           RIVA, patients apart                                LSIL   1733    27.5       36.1
+[0]           RIVA, patients apart                                NILM   9740    92.8       80.3
+[0] APCData, filename groups apart                               ASC-H    178    12.9       15.6
+[0] APCData, filename groups apart                              ASC-US    336    38.7       29.3
+[0] APCData, filename groups apart                                HSIL    419    35.1       50.5
+[0] APCData, filename groups apart                                LSIL    444    36.7       34.2
+[0] APCData, filename groups apart Negative for intraepithelial lesion   2076    97.6       96.0
+[0] APCData, filename groups apart                                 SCC    126    13.5       15.3
+[0]    RIVA, cells split at random                                ASCH    255    51.0       68.8
+[0]    RIVA, cells split at random                               ASCUS    173    16.2       58.3
+[0]    RIVA, cells split at random                                  CA   1302    84.9       83.0
+[0]    RIVA, cells split at random                                ENDO    740    78.0       82.1
+[0]    RIVA, cells split at random                                HSIL   1272    68.3       73.3
+[0]    RIVA, cells split at random                                LSIL   1733    49.7       58.3
+[0]    RIVA, cells split at random                                NILM   9740    94.0       89.1
+[0]    SIPaKMeD, photographs apart                        Dyskeratotic    708    94.9       96.7
+[0]    SIPaKMeD, photographs apart                        Koilocytotic    741    92.0       89.4
+[0]    SIPaKMeD, photographs apart                         Metaplastic    724    93.9       94.7
+[0]    SIPaKMeD, photographs apart                           Parabasal    719    99.3      100.0
+[0]    SIPaKMeD, photographs apart            Superficial-Intermediate    760    98.9       98.7

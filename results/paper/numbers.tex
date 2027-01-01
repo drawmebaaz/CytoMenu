@@ -1,0 +1,563 @@
+% Written by evidence.py. Every command is one row of results_ledger.csv. Do not edit by hand.
+\newcommand{\AgreeAll}{93.0}
+\newcommand{\AgreeAllN}{2,321}
+\newcommand{\AgreeSplit}{67.4}
+\newcommand{\AgreeSplitN}{825}
+\newcommand{\ApcAbsent}{79.5}
+\newcommand{\ApcAnchorAcc}{73.54}
+\newcommand{\ApcAnchorCost}{$-$0.36}
+\newcommand{\ApcAnchorCostCI}{$-$1.18 to 0.36}
+\newcommand{\ApcAnchorF}{43.28}
+\newcommand{\ApcAnchorGain}{0.50}
+\newcommand{\ApcAnchorGainCI}{$-$0.09 to 1.22}
+\newcommand{\ApcAucHigh}{0.97}
+\newcommand{\ApcAucLow}{0.55}
+\newcommand{\ApcBothBroken}{14}
+\newcommand{\ApcBothRight}{9}
+\newcommand{\ApcBothShare}{39}
+\newcommand{\ApcBroken}{69}
+\newcommand{\ApcCells}{3,579}
+\newcommand{\ApcChanceOne}{33.7}
+\newcommand{\ApcChanceTwo}{44.6}
+\newcommand{\ApcCostHigh}{0.03}
+\newcommand{\ApcCostHighAbs}{0.03}
+\newcommand{\ApcCostHighCI}{$-$0.20 to 0.29}
+\newcommand{\ApcCostLow}{$-$0.08}
+\newcommand{\ApcCostLowAbs}{0.08}
+\newcommand{\ApcCostLowCI}{$-$0.33 to 0.14}
+\newcommand{\ApcCrowd}{0.61}
+\newcommand{\ApcCrowdCI}{$-$2.03 to 3.10}
+\newcommand{\ApcCrowdN}{658}
+\newcommand{\ApcDiffer}{1,378}
+\newcommand{\ApcDonor}{71.73}
+\newcommand{\ApcEceFinal}{9.76}
+\newcommand{\ApcEceReader}{10.69}
+\newcommand{\ApcErrors}{965}
+\newcommand{\ApcFalse}{25}
+\newcommand{\ApcFewCells}{1.01}
+\newcommand{\ApcFewCellsCI}{$-$0.53 to 2.58}
+\newcommand{\ApcFinal}{73.90}
+\newcommand{\ApcFinalBal}{43.63}
+\newcommand{\ApcFinalDiffer}{62.70}
+\newcommand{\ApcFinalF}{43.12}
+\newcommand{\ApcFinds}{290}
+\newcommand{\ApcFindsLost}{49}
+\newcommand{\ApcFindsLostAnchor}{2}
+\newcommand{\ApcFixed}{100}
+\newcommand{\ApcFreeMissedHigh}{51}
+\newcommand{\ApcFreeMissedLow}{45}
+\newcommand{\ApcGain}{0.87}
+\newcommand{\ApcGainCI}{$-$0.25 to 2.15}
+\newcommand{\ApcGainDiffer}{1.23}
+\newcommand{\ApcGainDifferCI}{$-$0.51 to 2.99}
+\newcommand{\ApcGainF}{0.46}
+\newcommand{\ApcGainFCI}{$-$1.46 to 5.46}
+\newcommand{\ApcGainMixed}{0.74}
+\newcommand{\ApcGainMixedCI}{$-$0.40 to 2.05}
+\newcommand{\ApcGainSingle}{3.05}
+\newcommand{\ApcGainSingleCI}{$-$1.28 to 9.03}
+\newcommand{\ApcGainStrict}{0.44}
+\newcommand{\ApcGainStrictCI}{$-$1.40 to 2.11}
+\newcommand{\ApcGapOne}{5.41}
+\newcommand{\ApcGapOneCI}{4.21 to 6.56}
+\newcommand{\ApcGapTwo}{3.48}
+\newcommand{\ApcGapTwoCI}{2.67 to 4.52}
+\newcommand{\ApcGenHigh}{1.15}
+\newcommand{\ApcGenLow}{0.11}
+\newcommand{\ApcGenN}{4}
+\newcommand{\ApcGenSure}{0}
+\newcommand{\ApcGridAbove}{15}
+\newcommand{\ApcGridHigh}{75.55}
+\newcommand{\ApcGridLow}{73.48}
+\newcommand{\ApcHelper}{4.03}
+\newcommand{\ApcHelperBase}{19.2}
+\newcommand{\ApcHelperClass}{37.3}
+\newcommand{\ApcHelperFlip}{10.5}
+\newcommand{\ApcHelperFlipRandom}{2.7}
+\newcommand{\ApcHelperGap}{3.59}
+\newcommand{\ApcHelperGapCI}{2.70 to 4.40}
+\newcommand{\ApcHelperRandom}{0.44}
+\newcommand{\ApcIcc}{0.33}
+\newcommand{\ApcIccClass}{0.19}
+\newcommand{\ApcIccClassNull}{0.00}
+\newcommand{\ApcIccNull}{0.00}
+\newcommand{\ApcIccSame}{0.28}
+\newcommand{\ApcKeepFifth}{1.17}
+\newcommand{\ApcKeepFifthCI}{$-$0.33 to 2.68}
+\newcommand{\ApcKeepHalf}{0.94}
+\newcommand{\ApcKeepHalfCI}{$-$0.17 to 2.08}
+\newcommand{\ApcKind}{2.11}
+\newcommand{\ApcKindAfter}{40.49}
+\newcommand{\ApcKindBefore}{38.38}
+\newcommand{\ApcKindCI}{$-$0.65 to 4.93}
+\newcommand{\ApcKindN}{1,467}
+\newcommand{\ApcLeastOne}{5.01}
+\newcommand{\ApcLeastTwo}{0.12}
+\newcommand{\ApcManyCells}{0.71}
+\newcommand{\ApcManyCellsCI}{$-$0.68 to 2.51}
+\newcommand{\ApcMenuGain}{0.67}
+\newcommand{\ApcMenuGainCI}{$-$0.40 to 1.99}
+\newcommand{\ApcMissAuc}{0.620}
+\newcommand{\ApcMissAucGain}{$-$0.001}
+\newcommand{\ApcMissAucGainCI}{$-$0.017 to 0.013}
+\newcommand{\ApcMissAucWith}{0.619}
+\newcommand{\ApcMissExact}{94.48}
+\newcommand{\ApcMissHit}{26.93}
+\newcommand{\ApcMissHitStable}{43.71}
+\newcommand{\ApcMissNever}{51.88}
+\newcommand{\ApcMissOne}{14.67}
+\newcommand{\ApcMissSideFree}{0.78}
+\newcommand{\ApcMissSure}{95}
+\newcommand{\ApcMissSureFlip}{0}
+\newcommand{\ApcMissTwo}{23.49}
+\newcommand{\ApcMissed}{36}
+\newcommand{\ApcMixed}{383}
+\newcommand{\ApcNamedRight}{49.7}
+\newcommand{\ApcNamedTwo}{8.67}
+\newcommand{\ApcNested}{0.87}
+\newcommand{\ApcNestedCI}{$-$0.25 to 2.15}
+\newcommand{\ApcNewBroken}{55}
+\newcommand{\ApcNewRight}{91}
+\newcommand{\ApcNewShare}{62}
+\newcommand{\ApcNilm}{58}
+\newcommand{\ApcNllFinal}{0.77}
+\newcommand{\ApcNllReader}{0.70}
+\newcommand{\ApcPhotos}{425}
+\newcommand{\ApcPubBest}{71.39}
+\newcommand{\ApcPubBestName}{Pyramid transformer}
+\newcommand{\ApcPubGap}{2.51}
+\newcommand{\ApcPubGapCI}{0.73 to 4.69}
+\newcommand{\ApcPubN}{4}
+\newcommand{\ApcPubOne}{74.18}
+\newcommand{\ApcPubOneGap}{2.79}
+\newcommand{\ApcPubOneGapCI}{0.80 to 5.26}
+\newcommand{\ApcPubOneSure}{4}
+\newcommand{\ApcPubSure}{4}
+\newcommand{\ApcRandomChangeOne}{6.8}
+\newcommand{\ApcRandomChangeTwo}{12.0}
+\newcommand{\ApcRandomOne}{8.61}
+\newcommand{\ApcRandomTwo}{3.15}
+\newcommand{\ApcRare}{$-$3.95}
+\newcommand{\ApcRareAnchor}{$-$0.44}
+\newcommand{\ApcRareAnchorCI}{$-$3.25 to 2.55}
+\newcommand{\ApcRareCI}{$-$10.11 to 0.65}
+\newcommand{\ApcRareN}{228}
+\newcommand{\ApcReader}{73.04}
+\newcommand{\ApcReaderBal}{43.05}
+\newcommand{\ApcReaderF}{42.66}
+\newcommand{\ApcRuleHigh}{0.58}
+\newcommand{\ApcRuleHighCI}{0.18 to 1.20}
+\newcommand{\ApcRuleLow}{0.44}
+\newcommand{\ApcRuleLowCI}{0.13 to 0.87}
+\newcommand{\ApcRuleSure}{4}
+\newcommand{\ApcRunHigh}{0.95}
+\newcommand{\ApcRunLow}{0.28}
+\newcommand{\ApcRuns}{3}
+\newcommand{\ApcSameOne}{70.7}
+\newcommand{\ApcSameTwo}{87.4}
+\newcommand{\ApcSccCells}{126}
+\newcommand{\ApcSccPhotos}{5}
+\newcommand{\ApcSens}{97.6}
+\newcommand{\ApcSensHigh}{99.4}
+\newcommand{\ApcSick}{1,503}
+\newcommand{\ApcSideMenu}{0.998}
+\newcommand{\ApcSideMenuDiffer}{0.994}
+\newcommand{\ApcSideReader}{0.998}
+\newcommand{\ApcSideReaderDiffer}{0.997}
+\newcommand{\ApcSimple}{1.01}
+\newcommand{\ApcSimpleCI}{$-$0.22 to 2.28}
+\newcommand{\ApcSpec}{98.8}
+\newcommand{\ApcStrict}{902}
+\newcommand{\ApcTests}{82}
+\newcommand{\ApcThirtyClass}{4.5}
+\newcommand{\ApcTopChangeOne}{10.8}
+\newcommand{\ApcTopChangeTwo}{16.8}
+\newcommand{\ApcTopOne}{14.01}
+\newcommand{\ApcTopTwo}{6.63}
+\newcommand{\ApcTrue}{92.04}
+\newcommand{\ApcTwins}{17}
+\newcommand{\ExpertCells}{3,380}
+\newcommand{\ExpertClassHigh}{0.32}
+\newcommand{\ExpertClassLow}{0.23}
+\newcommand{\ExpertHigh}{0.35}
+\newcommand{\ExpertLow}{0.28}
+\newcommand{\ExpertNull}{0.00}
+\newcommand{\ExpertPhotos}{378}
+\newcommand{\ExpertTies}{734}
+\newcommand{\HumanCells}{10,510}
+\newcommand{\HumanGap}{$-$1.78}
+\newcommand{\HumanGapCI}{$-$5.61 to 1.57}
+\newcommand{\HumanHigh}{96.6}
+\newcommand{\HumanLow}{83.0}
+\newcommand{\HumanMean}{91.3}
+\newcommand{\HumanModel}{89.5}
+\newcommand{\HumanReader}{89.6}
+\newcommand{\IoAcc}{69.48}
+\newcommand{\IoDiffer}{$-$16.59}
+\newcommand{\IoDifferCI}{$-$19.86 to $-$13.19}
+\newcommand{\IoF}{32.18}
+\newcommand{\IoGain}{$-$1.06}
+\newcommand{\IoGainCI}{$-$3.03 to 1.42}
+\newcommand{\IoMissed}{2,119}
+\newcommand{\IoReader}{70.54}
+\newcommand{\IoReaderMissed}{1,496}
+\newcommand{\IoRuled}{69.47}
+\newcommand{\IoRuledStrict}{$-$4.08}
+\newcommand{\IoRuledStrictCI}{$-$5.98 to $-$2.41}
+\newcommand{\IoStrict}{$-$18.48}
+\newcommand{\IoStrictCI}{$-$22.32 to $-$14.23}
+\newcommand{\KnownAcc}{99.3}
+\newcommand{\KnownCells}{534}
+\newcommand{\KnownHit}{83.1}
+\newcommand{\KnownNucleus}{77.2}
+\newcommand{\KnownOuter}{79.4}
+\newcommand{\KnownRing}{92.7}
+\newcommand{\LeakNets}{78}
+\newcommand{\LimitEqual}{1,376}
+\newcommand{\LimitTests}{1,500}
+\newcommand{\LimitWrong}{0}
+\newcommand{\OutFinal}{66.47}
+\newcommand{\OutFinalF}{24.40}
+\newcommand{\OutGain}{0.39}
+\newcommand{\OutGainCI}{$-$0.30 to 1.24}
+\newcommand{\OutGainDiffer}{$-$0.80}
+\newcommand{\OutGainDifferCI}{$-$1.93 to 0.65}
+\newcommand{\OutMissed}{674}
+\newcommand{\OutNets}{9}
+\newcommand{\OutReader}{66.08}
+\newcommand{\OutReaderF}{26.07}
+\newcommand{\OutSideAuc}{0.984}
+\newcommand{\PairHighOther}{60.2}
+\newcommand{\PairHighSame}{55.7}
+\newcommand{\PairOther}{88.2}
+\newcommand{\PairSame}{87.2}
+\newcommand{\PoolApcAlone}{73.23}
+\newcommand{\PoolApcAloneMenu}{74.18}
+\newcommand{\PoolApcGain}{0.14}
+\newcommand{\PoolApcGainCI}{$-$0.84 to 1.12}
+\newcommand{\PoolApcJoint}{73.37}
+\newcommand{\PoolApcJointMenu}{73.99}
+\newcommand{\PoolRivaAlone}{70.54}
+\newcommand{\PoolRivaAloneMenu}{70.95}
+\newcommand{\PoolRivaGain}{0.70}
+\newcommand{\PoolRivaGainCI}{$-$0.20 to 1.71}
+\newcommand{\PoolRivaJoint}{71.25}
+\newcommand{\PoolRivaJointMenu}{71.80}
+\newcommand{\RandomAcc}{83.54}
+\newcommand{\RandomF}{65.88}
+\newcommand{\RandomGap}{13.00}
+\newcommand{\RandomShare}{99.7}
+\newcommand{\RivaAbsent}{53.2}
+\newcommand{\RivaAnchorAcc}{70.95}
+\newcommand{\RivaAnchorCost}{$-$0.32}
+\newcommand{\RivaAnchorCostCI}{$-$0.54 to $-$0.12}
+\newcommand{\RivaAnchorF}{36.56}
+\newcommand{\RivaAnchorGain}{0.05}
+\newcommand{\RivaAnchorGainCI}{$-$0.39 to 0.51}
+\newcommand{\RivaAucHigh}{0.95}
+\newcommand{\RivaAucLow}{0.50}
+\newcommand{\RivaBothBroken}{116}
+\newcommand{\RivaBothRight}{44}
+\newcommand{\RivaBothShare}{28}
+\newcommand{\RivaBroken}{203}
+\newcommand{\RivaCells}{15,215}
+\newcommand{\RivaChanceOne}{31.2}
+\newcommand{\RivaChanceTwo}{37.4}
+\newcommand{\RivaCostHigh}{$-$1.18}
+\newcommand{\RivaCostHighAbs}{1.18}
+\newcommand{\RivaCostHighCI}{$-$2.50 to 0.14}
+\newcommand{\RivaCostLow}{$-$1.49}
+\newcommand{\RivaCostLowAbs}{1.49}
+\newcommand{\RivaCostLowCI}{$-$2.85 to $-$0.40}
+\newcommand{\RivaCrowd}{0.81}
+\newcommand{\RivaCrowdCI}{$-$0.52 to 2.10}
+\newcommand{\RivaCrowdN}{1,359}
+\newcommand{\RivaDiffer}{3,146}
+\newcommand{\RivaDonor}{68.57}
+\newcommand{\RivaEceFinal}{5.87}
+\newcommand{\RivaEceReader}{6.21}
+\newcommand{\RivaErrors}{4,428}
+\newcommand{\RivaFalse}{1,314}
+\newcommand{\RivaFewCells}{0.54}
+\newcommand{\RivaFewCellsCI}{$-$0.60 to 1.58}
+\newcommand{\RivaFinal}{71.27}
+\newcommand{\RivaFinalBal}{36.56}
+\newcommand{\RivaFinalDiffer}{50.67}
+\newcommand{\RivaFinalF}{36.60}
+\newcommand{\RivaFinds}{427}
+\newcommand{\RivaFindsLost}{45}
+\newcommand{\RivaFindsLostAnchor}{4}
+\newcommand{\RivaFixed}{260}
+\newcommand{\RivaFreeMissedHigh}{2,060}
+\newcommand{\RivaFreeMissedLow}{1,929}
+\newcommand{\RivaGain}{0.37}
+\newcommand{\RivaGainCI}{$-$0.21 to 0.98}
+\newcommand{\RivaGainDiffer}{$-$0.57}
+\newcommand{\RivaGainDifferCI}{$-$1.79 to 0.53}
+\newcommand{\RivaGainF}{$-$0.07}
+\newcommand{\RivaGainFCI}{$-$1.27 to 1.02}
+\newcommand{\RivaGainMixed}{0.43}
+\newcommand{\RivaGainMixedCI}{$-$0.18 to 1.02}
+\newcommand{\RivaGainSingle}{0.26}
+\newcommand{\RivaGainSingleCI}{$-$0.82 to 1.38}
+\newcommand{\RivaGainStrict}{$-$0.56}
+\newcommand{\RivaGainStrictCI}{$-$1.94 to 0.66}
+\newcommand{\RivaGapOne}{9.12}
+\newcommand{\RivaGapOneCI}{7.78 to 10.52}
+\newcommand{\RivaGapTwo}{8.04}
+\newcommand{\RivaGapTwoCI}{6.04 to 10.97}
+\newcommand{\RivaGenHigh}{1.03}
+\newcommand{\RivaGenLow}{0.15}
+\newcommand{\RivaGenN}{4}
+\newcommand{\RivaGenSure}{2}
+\newcommand{\RivaGridAbove}{11}
+\newcommand{\RivaGridHigh}{71.50}
+\newcommand{\RivaGridLow}{69.90}
+\newcommand{\RivaHelper}{1.88}
+\newcommand{\RivaHelperBase}{28.5}
+\newcommand{\RivaHelperClass}{38.4}
+\newcommand{\RivaHelperFlip}{3.6}
+\newcommand{\RivaHelperFlipRandom}{0.6}
+\newcommand{\RivaHelperGap}{1.82}
+\newcommand{\RivaHelperGapCI}{1.45 to 2.25}
+\newcommand{\RivaHelperRandom}{0.06}
+\newcommand{\RivaIcc}{0.45}
+\newcommand{\RivaIccClass}{0.36}
+\newcommand{\RivaIccClassNull}{0.00}
+\newcommand{\RivaIccNull}{0.00}
+\newcommand{\RivaIccSame}{0.39}
+\newcommand{\RivaKeepFifth}{0.09}
+\newcommand{\RivaKeepFifthCI}{$-$0.56 to 0.73}
+\newcommand{\RivaKeepHalf}{0.48}
+\newcommand{\RivaKeepHalfCI}{$-$0.09 to 1.07}
+\newcommand{\RivaKind}{2.42}
+\newcommand{\RivaKindAfter}{55.16}
+\newcommand{\RivaKindBefore}{52.74}
+\newcommand{\RivaKindCI}{0.06 to 4.74}
+\newcommand{\RivaKindN}{3,265}
+\newcommand{\RivaLeastOne}{3.00}
+\newcommand{\RivaLeastTwo}{0.52}
+\newcommand{\RivaManyCells}{0.35}
+\newcommand{\RivaManyCellsCI}{$-$0.31 to 1.02}
+\newcommand{\RivaMenuGain}{0.22}
+\newcommand{\RivaMenuGainCI}{$-$0.39 to 0.80}
+\newcommand{\RivaMissAuc}{0.563}
+\newcommand{\RivaMissAucGain}{$-$0.015}
+\newcommand{\RivaMissAucGainCI}{$-$0.036 to 0.002}
+\newcommand{\RivaMissAucWith}{0.547}
+\newcommand{\RivaMissExact}{91.40}
+\newcommand{\RivaMissHit}{28.34}
+\newcommand{\RivaMissHitStable}{40.49}
+\newcommand{\RivaMissNever}{56.05}
+\newcommand{\RivaMissOne}{5.24}
+\newcommand{\RivaMissSideFree}{4.21}
+\newcommand{\RivaMissSure}{137}
+\newcommand{\RivaMissSureFlip}{0}
+\newcommand{\RivaMissTwo}{9.48}
+\newcommand{\RivaMissed}{1,470}
+\newcommand{\RivaMixed}{564}
+\newcommand{\RivaNamedRight}{51.3}
+\newcommand{\RivaNamedTwo}{12.42}
+\newcommand{\RivaNested}{0.37}
+\newcommand{\RivaNestedCI}{$-$0.21 to 0.98}
+\newcommand{\RivaNewBroken}{87}
+\newcommand{\RivaNewRight}{216}
+\newcommand{\RivaNewShare}{71}
+\newcommand{\RivaNilm}{64}
+\newcommand{\RivaNllFinal}{0.89}
+\newcommand{\RivaNllReader}{0.93}
+\newcommand{\RivaPatients}{111}
+\newcommand{\RivaPhotos}{959}
+\newcommand{\RivaPubBest}{68.99}
+\newcommand{\RivaPubBestName}{Pyramid transformer}
+\newcommand{\RivaPubGap}{2.28}
+\newcommand{\RivaPubGapCI}{0.40 to 4.23}
+\newcommand{\RivaPubN}{4}
+\newcommand{\RivaPubOne}{70.95}
+\newcommand{\RivaPubOneGap}{1.96}
+\newcommand{\RivaPubOneGapCI}{0.05 to 3.87}
+\newcommand{\RivaPubOneSure}{4}
+\newcommand{\RivaPubSure}{4}
+\newcommand{\RivaRandomChangeOne}{17.4}
+\newcommand{\RivaRandomChangeTwo}{8.3}
+\newcommand{\RivaRandomOne}{9.56}
+\newcommand{\RivaRandomTwo}{5.12}
+\newcommand{\RivaRare}{$-$2.43}
+\newcommand{\RivaRareAnchor}{$-$1.00}
+\newcommand{\RivaRareAnchorCI}{$-$3.37 to 1.10}
+\newcommand{\RivaRareCI}{$-$5.14 to 0.18}
+\newcommand{\RivaRareN}{700}
+\newcommand{\RivaReader}{70.90}
+\newcommand{\RivaReaderBal}{36.94}
+\newcommand{\RivaReaderF}{36.68}
+\newcommand{\RivaRuleHigh}{9.03}
+\newcommand{\RivaRuleHighCI}{6.63 to 11.50}
+\newcommand{\RivaRuleLow}{3.37}
+\newcommand{\RivaRuleLowCI}{1.64 to 5.31}
+\newcommand{\RivaRuleSure}{5}
+\newcommand{\RivaRunHigh}{0.49}
+\newcommand{\RivaRunLow}{0.41}
+\newcommand{\RivaRuns}{3}
+\newcommand{\RivaSameOne}{69.9}
+\newcommand{\RivaSameTwo}{69.7}
+\newcommand{\RivaSccCells}{1,302}
+\newcommand{\RivaSccPhotos}{10}
+\newcommand{\RivaSens}{69.0}
+\newcommand{\RivaSensHigh}{80.3}
+\newcommand{\RivaSick}{4,735}
+\newcommand{\RivaSideMenu}{0.864}
+\newcommand{\RivaSideMenuDiffer}{0.660}
+\newcommand{\RivaSideReader}{0.880}
+\newcommand{\RivaSideReaderDiffer}{0.802}
+\newcommand{\RivaSimple}{0.25}
+\newcommand{\RivaSimpleCI}{$-$0.29 to 0.76}
+\newcommand{\RivaSpec}{87.5}
+\newcommand{\RivaStrict}{2,327}
+\newcommand{\RivaThirty}{2.1}
+\newcommand{\RivaThirtyClass}{2.6}
+\newcommand{\RivaTopChangeOne}{29.6}
+\newcommand{\RivaTopChangeTwo}{16.3}
+\newcommand{\RivaTopOne}{18.68}
+\newcommand{\RivaTopTwo}{13.16}
+\newcommand{\RivaTrue}{77.40}
+\newcommand{\RivaTwins}{0}
+\newcommand{\RivaWorth}{1,880}
+\newcommand{\ShiftTenFinal}{70.72}
+\newcommand{\ShiftTenGain}{0.34}
+\newcommand{\ShiftTenGainCI}{$-$0.19 to 0.85}
+\newcommand{\ShiftTenReader}{70.38}
+\newcommand{\ShiftTwentyFinal}{70.14}
+\newcommand{\ShiftTwentyGain}{0.57}
+\newcommand{\ShiftTwentyGainCI}{0.02 to 1.12}
+\newcommand{\ShiftTwentyReader}{69.57}
+\newcommand{\SipBal}{96.96}
+\newcommand{\SipCells}{3,652}
+\newcommand{\SipChanceOne}{26.1}
+\newcommand{\SipChanceTwo}{26.3}
+\newcommand{\SipF}{96.95}
+\newcommand{\SipGapOne}{3.67}
+\newcommand{\SipGapOneCI}{3.06 to 4.31}
+\newcommand{\SipGapTwo}{4.00}
+\newcommand{\SipGapTwoCI}{3.46 to 4.58}
+\newcommand{\SipHigh}{97.79}
+\newcommand{\SipKoil}{93.12}
+\newcommand{\SipLeastOne}{4.17}
+\newcommand{\SipLeastTwo}{3.26}
+\newcommand{\SipLow}{96.05}
+\newcommand{\SipMixed}{0}
+\newcommand{\SipNamedRight}{40.3}
+\newcommand{\SipNamedTwo}{5.98}
+\newcommand{\SipPhotos}{869}
+\newcommand{\SipPubBest}{96.44}
+\newcommand{\SipPubBestName}{Pyramid transformer}
+\newcommand{\SipPubGap}{0.52}
+\newcommand{\SipPubGapCI}{$-$0.06 to 1.12}
+\newcommand{\SipPubN}{4}
+\newcommand{\SipPubOne}{96.77}
+\newcommand{\SipPubOneGap}{0.33}
+\newcommand{\SipPubOneGapCI}{$-$0.27 to 0.96}
+\newcommand{\SipPubOneSure}{2}
+\newcommand{\SipPubSure}{3}
+\newcommand{\SipRandomChangeOne}{5.1}
+\newcommand{\SipRandomChangeTwo}{2.0}
+\newcommand{\SipRandomOne}{6.31}
+\newcommand{\SipRandomTwo}{5.57}
+\newcommand{\SipReader}{96.96}
+\newcommand{\SipRunHigh}{96.80}
+\newcommand{\SipRunLow}{96.77}
+\newcommand{\SipSameOne}{58.2}
+\newcommand{\SipSameTwo}{61.9}
+\newcommand{\SipShareCorr}{0.96}
+\newcommand{\SipShareError}{1.8}
+\newcommand{\SipShuffled}{45.81}
+\newcommand{\SipSum}{99.12}
+\newcommand{\SipTopChangeOne}{9.1}
+\newcommand{\SipTopChangeTwo}{4.1}
+\newcommand{\SipTopOne}{9.98}
+\newcommand{\SipTopTwo}{9.57}
+\newcommand{\SipTwins}{241}
+\newcommand{\SizeAll}{306.0}
+\newcommand{\SizeTrained}{2.24}
+\newcommand{\SmallAbsent}{56.2}
+\newcommand{\SmallAucHigh}{0.96}
+\newcommand{\SmallAucLow}{0.50}
+\newcommand{\SmallBroken}{256}
+\newcommand{\SmallCostHigh}{$-$0.83}
+\newcommand{\SmallCostHighAbs}{0.83}
+\newcommand{\SmallCostHighCI}{$-$1.66 to $-$0.03}
+\newcommand{\SmallCostLow}{$-$1.91}
+\newcommand{\SmallCostLowAbs}{1.91}
+\newcommand{\SmallCostLowCI}{$-$3.96 to $-$0.01}
+\newcommand{\SmallDonor}{64.74}
+\newcommand{\SmallErrors}{5,095}
+\newcommand{\SmallFalse}{1,983}
+\newcommand{\SmallFinal}{68.93}
+\newcommand{\SmallFinalBal}{33.27}
+\newcommand{\SmallFinalDiffer}{48.12}
+\newcommand{\SmallFinalF}{31.62}
+\newcommand{\SmallFixed}{623}
+\newcommand{\SmallFreeMissedHigh}{2,158}
+\newcommand{\SmallFreeMissedLow}{1,190}
+\newcommand{\SmallGain}{2.41}
+\newcommand{\SmallGainCI}{1.21 to 3.93}
+\newcommand{\SmallGainDiffer}{2.67}
+\newcommand{\SmallGainDifferCI}{$-$0.03 to 6.18}
+\newcommand{\SmallGainF}{4.35}
+\newcommand{\SmallGainFCI}{2.43 to 6.17}
+\newcommand{\SmallGainMixed}{3.01}
+\newcommand{\SmallGainMixedCI}{1.28 to 5.06}
+\newcommand{\SmallGainSingle}{1.16}
+\newcommand{\SmallGainSingleCI}{0.07 to 2.93}
+\newcommand{\SmallGainStrict}{2.84}
+\newcommand{\SmallGainStrictCI}{$-$0.05 to 6.32}
+\newcommand{\SmallGridAbove}{15}
+\newcommand{\SmallGridHigh}{69.33}
+\newcommand{\SmallGridLow}{67.74}
+\newcommand{\SmallIcc}{0.47}
+\newcommand{\SmallIccNull}{0.00}
+\newcommand{\SmallKind}{9.95}
+\newcommand{\SmallKindAfter}{57.16}
+\newcommand{\SmallKindBefore}{47.21}
+\newcommand{\SmallKindCI}{5.55 to 14.47}
+\newcommand{\SmallKindN}{3,658}
+\newcommand{\SmallMenuGain}{1.29}
+\newcommand{\SmallMenuGainCI}{0.36 to 2.46}
+\newcommand{\SmallMissed}{1,077}
+\newcommand{\SmallReader}{66.51}
+\newcommand{\SmallReaderBal}{29.49}
+\newcommand{\SmallReaderF}{27.27}
+\newcommand{\SmallRuleHigh}{7.50}
+\newcommand{\SmallRuleHighCI}{4.24 to 10.59}
+\newcommand{\SmallRuleLow}{5.98}
+\newcommand{\SmallRuleLowCI}{3.53 to 8.81}
+\newcommand{\SmallRuleSure}{5}
+\newcommand{\SmallRunHigh}{\pending}
+\newcommand{\SmallRunLow}{\pending}
+\newcommand{\SmallRuns}{1}
+\newcommand{\SmallSideMenu}{0.884}
+\newcommand{\SmallSideMenuDiffer}{0.691}
+\newcommand{\SmallSideReader}{0.873}
+\newcommand{\SmallSideReaderDiffer}{0.774}
+\newcommand{\SmallTrue}{74.49}
+\newcommand{\SpeedMenu}{1.4}
+\newcommand{\SpeedReader}{10.8}
+\newcommand{\StepApcFrozen}{72.59}
+\newcommand{\StepApcMean}{73.04}
+\newcommand{\StepApcOne}{73.23}
+\newcommand{\StepRivaFrozen}{69.35}
+\newcommand{\StepRivaMean}{70.90}
+\newcommand{\StepRivaOne}{70.54}
+\newcommand{\StepRivaPlain}{71.34}
+\newcommand{\StepSipFrozen}{95.84}
+\newcommand{\StepSipMean}{96.96}
+\newcommand{\StepSipOne}{96.77}
+\newcommand{\TrialPlain}{63.60}
+\newcommand{\TrialPlainIcc}{0.49}
+\newcommand{\TrialShare}{65.80}
+\newcommand{\TrialShareGain}{2.20}
+\newcommand{\TrialShareGainCI}{0.52 to 3.60}
+\newcommand{\TrialShareIcc}{0.49}
+\newcommand{\TrialTwin}{62.60}
+\newcommand{\TrialTwinGain}{$-$1.00}
+\newcommand{\TrialTwinGainCI}{$-$2.17 to $-$0.05}
+\newcommand{\TrialTwinIcc}{0.49}

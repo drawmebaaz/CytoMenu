@@ -1,0 +1,5 @@
+kind,cell,sentence
+Corrected by the photo,r15034,"Abnormal (85%), mostly because of the ring around the nucleus and the nucleus. Kind: SCC (50%). The attention adds most (+68 points). SCC is present on this photograph with 11% probability. The cell alone looked like HSIL. The other cell that helps most is r15035."
+"Right, abnormal",r02070,"Abnormal (93%), mostly because of the nucleus and the ring around the nucleus. Kind: SCC (84%). The attention adds most (+21 points). SCC is present on this photograph with 49% probability. The other cell that helps most is r02069."
+"Right, normal",r05294,"Normal (92%), mostly because of the surroundings and the ring around the nucleus. Kind: NILM (100%). The surroundings adds most (+6 points). NILM is present on this photograph with 100% probability."
+Made wrong by the photo,r11949,"Abnormal (97%), mostly because of the nucleus and the ring around the nucleus. Kind: HSIL (65%). The menu adds most (+40 points). HSIL is present on this photograph with 98% probability. The cell alone looked like SCC. The other cell that helps most is r11961."

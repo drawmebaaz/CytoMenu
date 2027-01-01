@@ -1,0 +1,14 @@
+check,found,result
+RIVA: patients in both training and test,0,PASS
+RIVA: photographs in both training and test,0,PASS
+RIVA: cells with a look-alike in another fold,0,PASS
+RIVA: second stage learned only from networks that never saw the test fold,yes,PASS
+APCData: filename groups in both training and test,0,PASS
+APCData: photographs in both training and test,0,PASS
+APCData: cells with a look-alike in another fold,17,SEE THE RESULT WITHOUT THEM
+APCData: second stage learned only from networks that never saw the test fold,yes,PASS
+SIPaKMeD: photographs in both training and test,0,PASS
+SIPaKMeD: photographs in both training and test,0,PASS
+SIPaKMeD: cells with a look-alike in another fold,241,SEE THE RESULT WITHOUT THEM
+Networks whose real training list was compared with the plan,78,PASS
+Networks with a different training list,0,PASS

@@ -1,0 +1,26 @@
+data,kind,cells,recall,precision
+"RIVA, patients apart",ASCH,255,1.96,2.4
+"RIVA, patients apart",ASCUS,173,0.0,0.0
+"RIVA, patients apart",CA,1302,24.5,42.14
+"RIVA, patients apart",ENDO,740,24.05,44.61
+"RIVA, patients apart",HSIL,1272,28.69,28.99
+"RIVA, patients apart",LSIL,1733,27.47,36.14
+"RIVA, patients apart",NILM,9740,92.8,80.29
+"APCData, filename groups apart",ASC-H,178,12.92,15.65
+"APCData, filename groups apart",ASC-US,336,38.69,29.35
+"APCData, filename groups apart",HSIL,419,35.08,50.52
+"APCData, filename groups apart",LSIL,444,36.71,34.24
+"APCData, filename groups apart",Negative for intraepithelial lesion,2076,97.59,95.97
+"APCData, filename groups apart",SCC,126,13.49,15.32
+"RIVA, cells split at random",ASCH,255,50.98,68.78
+"RIVA, cells split at random",ASCUS,173,16.18,58.33
+"RIVA, cells split at random",CA,1302,84.87,82.96
+"RIVA, cells split at random",ENDO,740,77.97,82.08
+"RIVA, cells split at random",HSIL,1272,68.32,73.33
+"RIVA, cells split at random",LSIL,1733,49.68,58.25
+"RIVA, cells split at random",NILM,9740,94.0,89.07
+"SIPaKMeD, photographs apart",Dyskeratotic,708,94.92,96.69
+"SIPaKMeD, photographs apart",Koilocytotic,741,92.04,89.38
+"SIPaKMeD, photographs apart",Metaplastic,724,93.92,94.71
+"SIPaKMeD, photographs apart",Parabasal,719,99.3,100.0
+"SIPaKMeD, photographs apart",Superficial-Intermediate,760,98.95,98.69

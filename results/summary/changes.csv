@@ -1,0 +1,5 @@
+comparison,cells,reader_correct,final_correct,changed,corrected,broken,changed_still_wrong,net,side_changes,abnormal_called_normal,reader_pct,final_pct,gain_pp,ci_low_pp,ci_high_pp
+RIVA,15215,10787,10844,897,260,203,434,57,0,1470,70.90,71.27,0.37,-0.21,0.98
+APCData,3579,2614,2645,327,100,69,158,31,0,36,73.04,73.90,0.87,-0.25,2.15
+RIVA small reader,15215,10120,10487,1840,623,256,961,367,0,1077,66.51,68.93,2.41,1.21,3.93
+RIVA to APCData,3579,2365,2379,160,53,39,68,14,0,674,66.08,66.47,0.39,-0.30,1.24

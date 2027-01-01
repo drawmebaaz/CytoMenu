@@ -1,0 +1,12 @@
+APCData uses filename groups, not verified study IDs. SCC support per fold is 118, 1 and 7.
+RIVA region explanations cover a fixed subset of 6,048 cells.
+Check leakage_check.csv for look-alikes. COMPLETE indicates execution, independent of the model verdict.
+Macros pending (some experiments have one seed or an empty subgroup)
+\newcommand{\SmallRunHigh}{\pending}
+\newcommand{\SmallRunLow}{\pending}
+
+SIPaKMeD image audit
+All 4,024 BMP checksums, dimensions, cell IDs, labels, groups and folds verified.
+The 372 historical cells are excluded from scoring and display.
+Differences from training: data_sha. See sip/visual_audit.json.
+Resized RGB bytes differ. Cards and image similarity review use this rebuild. Scores use the saved predictions.

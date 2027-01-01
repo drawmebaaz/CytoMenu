@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use CytoMenu, please cite the authors and identify the code revision used."
+title: "Controlling Contextual Interference in Cervical Cell Classification With CytoMenu"
+type: software
+repository-code: "https://github.com/drawmebaaz/CytoMenu"
+authors:
+  - family-names: Arya
+    given-names: Nikhilanand
+  - family-names: Rawat
+    given-names: Sourabh Singh
+  - family-names: Saini
+    given-names: Sahil
+keywords:
+  - cervical cytology
+  - cell classification
+  - explainable machine learning
+license: MIT

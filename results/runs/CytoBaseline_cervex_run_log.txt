@@ -1,0 +1,90 @@
+APC v3 | filename-derived groups | SHA256 d33e28f4b75f87afee47bf5d86f38fbe2edb4a18bc4b4231e02c224c434e88f8
+run started 2026-12-31 15:32 UTC
+python 3.13.16
+torch 2.11.0+cu130
+numpy 2.1.3
+pandas 2.3.3
+scipy 1.16.3
+sklearn 1.6.1
+timm 1.0.30
+cv2 4.14.0
+GPUs ['Tesla T4', 'Tesla T4']
+
+Jobs already finished: 9
+
+##### RIVA: read the data: 1 jobs, 0.0 h so far, 2026-12-31 15:32 UTC
+[0] Start prep-riva
+[0] RIVA labels merged: 15215 cells, 734 ties left out. Same cells and folds as in the fixed list
+[0] RIVA 15215 cells 959 photos 111 patients. No patient is in two folds.
+[0] Done prep-riva in 1.1 min
+
+##### APCData: read the data: 1 jobs, 0.0 h so far, 2026-12-31 15:33 UTC
+[0] Start prep-apc
+[0] APCData file: 2121 files. Folders: ['APCData cervical cytology cells', 'APCData cervical cytology cells/APCData_YOLO', 'APCData cervical cytology cells/APCData_YOLO/images', 'APCData cervical cytology cells/APCData_YOLO/labels', 'APCData cervical cytology cells/APCData_points', 'APCData cervical cytology cells/APCData_points/images', 'APCData cervical cytology cells/APCData_points/labels', 'APCData cervical cytology cells/APCData_points/labels/csv', 'APCData cervical cytology cells/APCData_points/labels/json']
+[0] APCData: 425 pictures, 425 csv files with cells, 425 pictures matched
+[0] APCData: cells listed twice and used once: 0
+[0] APCData: rows 3579 without a picture 0 without one of the six classes 0 ['ASC-H', 'ASC-US', 'HSIL', 'LSIL', 'Negative', 'SCC']
+[0] APCData: 99.9% of the points lie in a box of the second label set with the same number, 19.2% in the boxes of another picture (425 pictures compared)
+[0] APC split SHA256 d33e28f4b75f87afee47bf5d86f38fbe2edb4a18bc4b4231e02c224c434e88f8
+[0] Grouping source: filename | units: 82
+[0] label  ASC-H  ASC-US  HSIL  LSIL  Negative for intraepithelial lesion  SCC
+[0] fold
+[0] 0         59     112   140   148                                  619  118
+[0] 1         59     112   139   148                                  731    1
+[0] 2         60     112   140   148                                  726    7
+[0]       cells  photos  units
+[0] fold
+[0] 0      1196     142     27
+[0] 1      1190     139     27
+[0] 2      1193     144     28
+[0] PASS: 0 overlapping grouping units. No photograph fallback.
+[0] APCData: the median nucleus is 1.42 times as wide as on RIVA (32.0 pixels there, 870 nuclei measured). Crop width 318 pixels
+[0] APCData 3579 cells 425 photos 82 filename groups kept apart {'Negative for intraepithelial lesion': np.int64(2076), 'LSIL': np.int64(444), 'HSIL': np.int64(419), 'ASC-US': np.int64(336), 'ASC-H': np.int64(178), 'SCC': np.int64(126)}
+[0] Done prep-apc in 2.2 min
+
+##### CERVEX on APCData: 3 jobs, 0.1 h so far, 2026-12-31 15:35 UTC
+[1] Start paper-apc-cervex-0
+[0] Start paper-apc-cervex-1
+[1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1] CERVEX, apc, fold 1: accuracy 64.80, 5.3 min
+[1] Done paper-apc-cervex-0 in 5.4 min
+[1] Start paper-apc-cervex-2
+[0] CERVEX, apc, fold 2: accuracy 69.83, 6.0 min
+[0] Done paper-apc-cervex-1 in 6.1 min
+[1] CERVEX, apc, fold 3: accuracy 70.33, 5.2 min
+[1] Done paper-apc-cervex-2 in 5.2 min
+
+##### Results
+[0] CERVEX
+[0]                           data  cells  accuracy   low  high  macro_F1  mean_recall  one_vs_rest_accuracy  abnormal_called_normal             folds
+[0]           RIVA, patients apart  15215     67.64 62.41 72.26     31.48        32.09                 90.76                  2314.0 65.33 67.41 70.22
+[0] APCData, filename groups apart   3579     68.32 63.90 73.44     36.41        38.28                 89.44                    75.0 64.80 69.83 70.33
+[0]    RIVA, cells split at random  15215     79.20 78.55 79.82     62.14        62.99                 94.06                   898.0 76.32 79.85 81.42
+[0]    SIPaKMeD, photographs apart   3652     94.19 92.69 95.48     94.18        94.22                 97.68                     NaN 94.38 94.45 93.76
+[0]                           data                                kind  cells  recall  precision
+[0]           RIVA, patients apart                                ASCH    255     6.3        6.7
+[0]           RIVA, patients apart                               ASCUS    173     0.6        3.6
+[0]           RIVA, patients apart                                  CA   1302    30.5       48.7
+[0]           RIVA, patients apart                                ENDO    740    47.7       35.0
+[0]           RIVA, patients apart                                HSIL   1272    37.7       29.4
+[0]           RIVA, patients apart                                LSIL   1733    11.0       27.9
+[0]           RIVA, patients apart                                NILM   9740    90.9       81.9
+[0] APCData, filename groups apart                               ASC-H    178    33.7       18.8
+[0] APCData, filename groups apart                              ASC-US    336    45.5       31.7
+[0] APCData, filename groups apart                                HSIL    419    25.5       34.6
+[0] APCData, filename groups apart                                LSIL    444    27.7       31.9
+[0] APCData, filename groups apart Negative for intraepithelial lesion   2076    96.4       96.4
+[0] APCData, filename groups apart                                 SCC    126     0.8       14.3
+[0]    RIVA, cells split at random                                ASCH    255    46.3       49.6
+[0]    RIVA, cells split at random                               ASCUS    173    28.9       34.0
+[0]    RIVA, cells split at random                                  CA   1302    84.7       80.3
+[0]    RIVA, cells split at random                                ENDO    740    78.6       68.8
+[0]    RIVA, cells split at random                                HSIL   1272    61.2       63.6
+[0]    RIVA, cells split at random                                LSIL   1733    54.2       43.5
+[0]    RIVA, cells split at random                                NILM   9740    87.1       91.9
+[0]    SIPaKMeD, photographs apart                        Dyskeratotic    708    98.2       93.7
+[0]    SIPaKMeD, photographs apart                        Koilocytotic    741    86.6       91.2
+[0]    SIPaKMeD, photographs apart                         Metaplastic    724    92.7       89.8
+[0]    SIPaKMeD, photographs apart                           Parabasal    719    96.5       97.6
+[0]    SIPaKMeD, photographs apart            Superficial-Intermediate    760    97.1       98.7

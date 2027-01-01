@@ -1,0 +1,40 @@
+# Python, notebook and local configuration
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+kaggle.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.pytest_cache/
+
+# Raw inputs, checkpoints and local runs
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+!/paper/CytoMenu_IEEE_Article_Source.zip
+*.part
+*.tmp
+.get_temp/
+.cytomenu_temp/
+/inputs/
+/restored/
+/build/
+/CytoMenu_*/
+/CytoBaseline_*/
+# TeX build files
+*.aux
+*.out
+*.log
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls

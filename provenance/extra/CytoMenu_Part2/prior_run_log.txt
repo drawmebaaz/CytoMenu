@@ -1,0 +1,335 @@
+run started 2026-12-31 07:37 UTC
+python 3.13.16
+torch 2.11.0+cu130
+numpy 2.1.3
+pandas 2.3.3
+scipy 1.16.3
+sklearn 1.6.1
+timm 1.0.30
+cv2 4.14.0
+GPUs ['Tesla T4', 'Tesla T4']
+
+Jobs already finished: 0 of 53
+
+##### RIVA: read the data: 1 jobs, 0.0 h so far, 2026-12-31 07:37 UTC
+[0] Start prep-riva
+[0] RIVA labels merged: 15215 cells, 734 ties left out. Same cells and folds as in the fixed list
+[0] RIVA 15215 cells 959 photos 111 patients. No patient is in two folds.
+[0] Done prep-riva in 1.2 min
+
+##### APCData: read the data: 1 jobs, 0.0 h so far, 2026-12-31 07:38 UTC
+[0] Start prep-apc
+[0] APCData file: 2121 files. Folders: ['APCData cervical cytology cells', 'APCData cervical cytology cells/APCData_YOLO', 'APCData cervical cytology cells/APCData_YOLO/images', 'APCData cervical cytology cells/APCData_YOLO/labels', 'APCData cervical cytology cells/APCData_points', 'APCData cervical cytology cells/APCData_points/images', 'APCData cervical cytology cells/APCData_points/labels', 'APCData cervical cytology cells/APCData_points/labels/csv', 'APCData cervical cytology cells/APCData_points/labels/json']
+[0] APCData: 425 pictures, 425 csv files with cells, 425 pictures matched
+[0] APCData: cells listed twice and used once: 0
+[0] APCData: rows 3579 without a picture 0 without one of the six classes 0 ['ASC-H', 'ASC-US', 'HSIL', 'LSIL', 'Negative', 'SCC']
+[0] APCData: 99.9% of the points lie in a box of the second label set with the same number, 19.2% in the boxes of another picture (425 pictures compared)
+[0] APCData: picture names without a test number, kept together in one fold: 4 ['0028 Image_258', '0029 Image_259', '0138 Image_260', '0465 Carcinoma asse)']
+[0] APCData: pictures per test number: {'1002': np.int64(2), '1006': np.int64(1), '1034': np.int64(2), '1108': np.int64(11), '1170': np.int64(1), '1173': np.int64(4), '1302': np.int64(1), '1332': np.int64(5), '1342': np.int64(1), '140': np.int64(1), '1405': np.int64(3), '1411': np.int64(8), '150': np.int64(17), '1510': np.int64(2), '1541': np.int64(6), '1581': np.int64(1), '1593': np.int64(4), '1596': np.int64(6), '1597': np.int64(6), '1633': np.int64(11), '18': np.int64(4), '186': np.int64(2), '217': np.int64(1), '219': np.int64(6), '221': np.int64(17), '223': np.int64(4), '241': np.int64(7), '247': np.int64(1), '25105': np.int64(2), '25144': np.int64(9), '25160': np.int64(5), '25208': np.int64(23), '25277': np.int64(1), '253': np.int64(3), '25652': np.int64(6), '25712': np.int64(2), '26177': np.int64(20), '26780': np.int64(4), '26955': np.int64(13), '28576': np.int64(7), '28678': np.int64(3), '28743': np.int64(2), '28748': np.int64(1), '28751': np.int64(2), '28786': np.int64(3), '28788': np.int64(6), '28792': np.int64(1), '28799': np.int64(1), '28897': np.int64(3), '29023': np.int64(6), '29126': np.int64(3), '29133': np.int64(3), '29310': np.int64(4), '29322': np.int64(6), '29728': np.int64(6), '313': np.int64(9), '314': np.int64(2), '3212': np.int64(6), '329': np.int64(8), '329728': np.int64(1), '335': np.int64(8), '345': np.int64(29), '362': np.int64(3), '402': np.int64(2), '403': np.int64(4), '428': np.int64(7), '483': np.int64(1), '493': np.int64(1), '494': np.int64(5), '554': np.int64(2), '593': np.int64(4), '622': np.int64(3), '630': np.int64(4), '637': np.int64(3), '71': np.int64(3), '719': np.int64(14), '77': np.int64(2), '814': np.int64(10), '863': np.int64(3), '867': np.int64(1), '915': np.int64(6), 'no number': np.int64(4)}
+[0] APCData: Pap test numbers found in the file names: 82 (the authors describe 73). Pap tests are kept apart | examples ['0001 ASC US 1170 19 (1)', '0004 ASC US C314 19 (2)', '0005 ASC US C314 19 (3)']
+[0] APCData folds, seed 0 kept apart: photographs
+[0] APCData: the median nucleus is 1.42 times as wide as on RIVA (32.0 pixels there, 867 nuclei measured). Crop width 256 pixels
+[0] APCData 3579 cells 425 photos 425 Pap tests or photos kept apart {'Negative for intraepithelial lesion': np.int64(2076), 'LSIL': np.int64(444), 'HSIL': np.int64(419), 'ASC-US': np.int64(336), 'ASC-H': np.int64(178), 'SCC': np.int64(126)}
+[0] Done prep-apc in 2.2 min
+
+##### SIPaKMeD: read the data: 1 jobs, 0.1 h so far, 2026-12-31 07:40 UTC
+[0] Start prep-sip
+[0] Verified cohort 3652 372 {'annotation_sha': 'b17fb56546ce0e8f8b5480c16bb5be6e0cc11b7849596cc28ccf01030c157093', 'data_sha': 'd8312d4604821490125ad14d427deaa4515a7b627c1aa4869dd74fe589b580fb', 'labels_sha': '4f8e5f710661d7d85947f508d7c9e898d3a62051ff2e130e338f0e2612f595e7', 'keys_sha': '64b7af2118b453dbced1aca6dcadf6f3709d4b0a27d5aa70c5275e27986ff6f3'}
+[0] UniCAS downloaded and checked
+[0] Done prep-sip in 15.2 min
+
+##### APCData, our reader, training: 9 jobs, 0.3 h so far, 2026-12-31 07:56 UTC
+[1] Start fit-apc-inside-0-42
+[0] Start fit-apc-inside-1-42
+[1] Fit mixed inside 0 42 last loss 1.2983
+[1] Done fit-apc-inside-0-42 in 5.7 min
+[1] Start fit-apc-inside-2-42
+[0] Fit mixed inside 1 42 last loss 1.3272
+[0] Done fit-apc-inside-1-42 in 5.7 min
+[0] Start fit-apc-inside-0-137
+[0] Fit mixed inside 0 137 last loss 1.3562
+[0] Done fit-apc-inside-0-137 in 5.4 min
+[0] Start fit-apc-inside-1-137
+[1] Fit mixed inside 2 42 last loss 1.3198
+[1] Done fit-apc-inside-2-42 in 5.6 min
+[1] Start fit-apc-inside-2-137
+[0] Fit mixed inside 1 137 last loss 1.3004
+[0] Done fit-apc-inside-1-137 in 5.4 min
+[0] Start fit-apc-inside-0-2026
+[1] Fit mixed inside 2 137 last loss 1.3525
+[1] Done fit-apc-inside-2-137 in 5.6 min
+[1] Start fit-apc-inside-1-2026
+[0] Fit mixed inside 0 2026 last loss 1.3052
+[0] Done fit-apc-inside-0-2026 in 5.5 min
+[0] Start fit-apc-inside-2-2026
+[1] Fit mixed inside 1 2026 last loss 1.3256
+[1] Done fit-apc-inside-1-2026 in 5.6 min
+[0] Fit mixed inside 2 2026 last loss 1.3324
+[0] Done fit-apc-inside-2-2026 in 5.4 min
+
+##### APCData, our reader, reading: 18 jobs, 0.8 h so far, 2026-12-31 08:23 UTC
+[0] Start read-apc-inside-full-0-42
+[1] Start read-apc-inside-parts-0-42
+[0] Done read-apc-inside-full-0-42 in 1.1 min
+[0] Start read-apc-inside-full-1-42
+[0] Done read-apc-inside-full-1-42 in 0.9 min
+[0] Start read-apc-inside-parts-1-42
+[1] Done read-apc-inside-parts-0-42 in 2.8 min
+[1] Start read-apc-inside-full-2-42
+[1] Done read-apc-inside-full-2-42 in 0.9 min
+[1] Start read-apc-inside-parts-2-42
+[0] Done read-apc-inside-parts-1-42 in 2.7 min
+[0] Start read-apc-inside-full-0-137
+[0] Done read-apc-inside-full-0-137 in 0.9 min
+[0] Start read-apc-inside-parts-0-137
+[1] Done read-apc-inside-parts-2-42 in 2.8 min
+[1] Start read-apc-inside-full-1-137
+[1] Done read-apc-inside-full-1-137 in 0.9 min
+[1] Start read-apc-inside-parts-1-137
+[0] Done read-apc-inside-parts-0-137 in 2.7 min
+[0] Start read-apc-inside-full-2-137
+[0] Done read-apc-inside-full-2-137 in 0.9 min
+[0] Start read-apc-inside-parts-2-137
+[1] Done read-apc-inside-parts-1-137 in 2.8 min
+[1] Start read-apc-inside-full-0-2026
+[1] Done read-apc-inside-full-0-2026 in 0.9 min
+[1] Start read-apc-inside-parts-0-2026
+[0] Done read-apc-inside-parts-2-137 in 2.7 min
+[0] Start read-apc-inside-full-1-2026
+[0] Done read-apc-inside-full-1-2026 in 0.9 min
+[0] Start read-apc-inside-parts-1-2026
+[1] Done read-apc-inside-parts-0-2026 in 2.8 min
+[1] Start read-apc-inside-full-2-2026
+[1] Done read-apc-inside-full-2-2026 in 0.9 min
+[1] Start read-apc-inside-parts-2-2026
+[0] Done read-apc-inside-parts-1-2026 in 2.7 min
+[1] Done read-apc-inside-parts-2-2026 in 2.8 min
+
+##### APCData, inner readers that never see the test fold: 1 jobs, 1.1 h so far, 2026-12-31 08:41 UTC
+[0] Start prep-apcnest
+[0] Done prep-apcnest in 0.0 min
+
+##### APCData, inner readers, training: 6 jobs, 1.1 h so far, 2026-12-31 08:41 UTC
+[0] Start fit-apcnest0-inside-0-42
+[1] Start fit-apcnest0-inside-1-42
+[0] Fit mixed inside 0 42 last loss 1.279
+[0] Done fit-apcnest0-inside-0-42 in 2.9 min
+[0] Start fit-apcnest1-inside-0-42
+[1] Fit mixed inside 1 42 last loss 1.2909
+[1] Done fit-apcnest0-inside-1-42 in 3.0 min
+[1] Start fit-apcnest1-inside-1-42
+[0] Fit mixed inside 0 42 last loss 1.279
+[0] Done fit-apcnest1-inside-0-42 in 3.0 min
+[0] Start fit-apcnest2-inside-0-42
+[1] Fit mixed inside 1 42 last loss 1.2475
+[1] Done fit-apcnest1-inside-1-42 in 3.0 min
+[1] Start fit-apcnest2-inside-1-42
+[0] Fit mixed inside 0 42 last loss 1.2696
+[0] Done fit-apcnest2-inside-0-42 in 3.0 min
+[1] Fit mixed inside 1 42 last loss 1.2472
+[1] Done fit-apcnest2-inside-1-42 in 3.0 min
+
+##### APCData, inner readers, reading: 6 jobs, 1.2 h so far, 2026-12-31 08:50 UTC
+[0] Start read-apcnest0-inside-full-0-42
+[1] Start read-apcnest0-inside-full-1-42
+[1] Done read-apcnest0-inside-full-1-42 in 1.2 min
+[0] Done read-apcnest0-inside-full-0-42 in 1.2 min
+[1] Start read-apcnest1-inside-full-0-42
+[0] Start read-apcnest1-inside-full-1-42
+[0] Done read-apcnest1-inside-full-1-42 in 1.1 min
+[0] Start read-apcnest2-inside-full-0-42
+[1] Done read-apcnest1-inside-full-0-42 in 1.2 min
+[1] Start read-apcnest2-inside-full-1-42
+[0] Done read-apcnest2-inside-full-0-42 in 1.1 min
+[1] Done read-apcnest2-inside-full-1-42 in 1.1 min
+
+##### SIPaKMeD: features: 1 jobs, 1.3 h so far, 2026-12-31 08:54 UTC
+[0] Start cache-sip
+[0] Done cache-sip in 1.0 min
+
+##### SIPaKMeD: outlines: 12 jobs, 1.3 h so far, 2026-12-31 08:55 UTC
+[1] Start mask-0-0
+[0] Start mask-0-1
+[0] Mask fit 0i1 1602 839
+[0] Done mask-0-1 in 3.3 min
+[0] Start mask-0-2
+[1] Mask fit 0i0 1634 807
+[1] Done mask-0-0 in 3.3 min
+[1] Start mask-0-3
+[0] Mask fit 0i2 1646 795
+[0] Done mask-0-2 in 3.3 min
+[0] Start mask-1-0
+[1] Mask fit 0o 2441 1211
+[1] Done mask-0-3 in 4.9 min
+[1] Start mask-1-1
+[0] Mask fit 1i0 1608 837
+[0] Done mask-1-0 in 3.2 min
+[0] Start mask-1-2
+[1] Mask fit 1i1 1667 778
+[1] Done mask-1-1 in 3.3 min
+[1] Start mask-1-3
+[0] Mask fit 1i2 1615 830
+[0] Done mask-1-2 in 3.2 min
+[0] Start mask-2-0
+[0] Mask fit 2i0 1614 804
+[0] Done mask-2-0 in 3.2 min
+[0] Start mask-2-1
+[1] Mask fit 1o 2445 1207
+[1] Done mask-1-3 in 4.9 min
+[1] Start mask-2-2
+[1] Mask fit 2i2 1524 894
+[1] Done mask-2-2 in 3.1 min
+[1] Start mask-2-3
+[0] Mask fit 2i1 1698 720
+[0] Done mask-2-1 in 3.4 min
+[1] Mask fit 2o 2418 1234
+[1] Done mask-2-3 in 4.8 min
+
+##### SIPaKMeD, our reader, training: 9 jobs, 1.7 h so far, 2026-12-31 09:19 UTC
+[1] Start fit-sip-inside-0-42
+[0] Start fit-sip-inside-1-42
+[0] Fit sip inside 1 42 last loss 0.4797
+[0] Done fit-sip-inside-1-42 in 11.1 min
+[0] Start fit-sip-inside-2-42
+[1] Fit sip inside 0 42 last loss 0.4954
+[1] Done fit-sip-inside-0-42 in 11.6 min
+[1] Start fit-sip-inside-0-137
+[0] Fit sip inside 2 42 last loss 0.4554
+[0] Done fit-sip-inside-2-42 in 10.9 min
+[0] Start fit-sip-inside-1-137
+[1] Fit sip inside 0 137 last loss 0.4795
+[1] Done fit-sip-inside-0-137 in 11.3 min
+[1] Start fit-sip-inside-2-137
+[0] Fit sip inside 1 137 last loss 0.4908
+[0] Done fit-sip-inside-1-137 in 11.0 min
+[0] Start fit-sip-inside-0-2026
+[1] Fit sip inside 2 137 last loss 0.4539
+[1] Done fit-sip-inside-2-137 in 11.2 min
+[1] Start fit-sip-inside-1-2026
+[0] Fit sip inside 0 2026 last loss 0.4837
+[0] Done fit-sip-inside-0-2026 in 11.0 min
+[0] Start fit-sip-inside-2-2026
+[1] Fit sip inside 1 2026 last loss 0.4933
+[1] Done fit-sip-inside-1-2026 in 11.4 min
+[0] Fit sip inside 2 2026 last loss 0.4598
+[0] Done fit-sip-inside-2-2026 in 10.9 min
+
+##### SIPaKMeD, our reader, reading: 18 jobs, 2.6 h so far, 2026-12-31 10:14 UTC
+[1] Start read-sip-inside-full-0-42
+[0] Start read-sip-inside-parts-0-42
+[1] Done read-sip-inside-full-0-42 in 1.8 min
+[1] Start read-sip-inside-full-1-42
+[0] Done read-sip-inside-parts-0-42 in 3.5 min
+[0] Start read-sip-inside-parts-1-42
+[1] Done read-sip-inside-full-1-42 in 1.8 min
+[1] Start read-sip-inside-full-2-42
+[1] Done read-sip-inside-full-2-42 in 1.9 min
+[1] Start read-sip-inside-parts-2-42
+[0] Done read-sip-inside-parts-1-42 in 3.3 min
+[0] Start read-sip-inside-full-0-137
+[0] Done read-sip-inside-full-0-137 in 1.8 min
+[0] Start read-sip-inside-parts-0-137
+[1] Done read-sip-inside-parts-2-42 in 3.4 min
+[1] Start read-sip-inside-full-1-137
+[1] Done read-sip-inside-full-1-137 in 1.9 min
+[1] Start read-sip-inside-parts-1-137
+[0] Done read-sip-inside-parts-0-137 in 3.3 min
+[0] Start read-sip-inside-full-2-137
+[0] Done read-sip-inside-full-2-137 in 1.8 min
+[0] Start read-sip-inside-parts-2-137
+[1] Done read-sip-inside-parts-1-137 in 3.4 min
+[1] Start read-sip-inside-full-0-2026
+[1] Done read-sip-inside-full-0-2026 in 1.9 min
+[1] Start read-sip-inside-parts-0-2026
+[0] Done read-sip-inside-parts-2-137 in 3.3 min
+[0] Start read-sip-inside-full-1-2026
+[0] Done read-sip-inside-full-1-2026 in 1.8 min
+[0] Start read-sip-inside-parts-1-2026
+[1] Done read-sip-inside-parts-0-2026 in 3.4 min
+[1] Start read-sip-inside-full-2-2026
+[1] Done read-sip-inside-full-2-2026 in 1.9 min
+[1] Start read-sip-inside-parts-2-2026
+[0] Done read-sip-inside-parts-1-2026 in 3.3 min
+[1] Done read-sip-inside-parts-2-2026 in 3.4 min
+
+##### Frozen encoder without our training: 2 jobs, 3.0 h so far, 2026-12-31 10:39 UTC
+[0] Start probe-sip
+[1] Start probe-apc
+[0] Frozen encoder, sip, fold 1: accuracy 96.20, penalty 0.01
+[0] Frozen encoder, sip, fold 2: accuracy 95.61, penalty 0.01
+[0] Frozen encoder, sip, fold 3: accuracy 95.71, penalty 0.01
+[0] Done probe-sip in 2.7 min
+[1] Frozen encoder, apc, fold 1: accuracy 74.90, penalty 0.001
+[1] Frozen encoder, apc, fold 2: accuracy 75.99, penalty 0.01
+[1] Frozen encoder, apc, fold 3: accuracy 79.70, penalty 0.01
+[1] Done probe-apc in 2.9 min
+
+##### RIVA, second reader of CytoIO, training: 3 jobs, 3.1 h so far, 2026-12-31 10:42 UTC
+[1] Start fit-riva-plain-0-42
+[0] Start fit-riva-plain-1-42
+[0] Fit mixed plain 1 42 last loss 0.8328
+[0] Done fit-riva-plain-1-42 in 12.4 min
+[0] Start fit-riva-plain-2-42
+[1] Fit mixed plain 0 42 last loss 0.8881
+[1] Done fit-riva-plain-0-42 in 13.0 min
+[0] Fit mixed plain 2 42 last loss 0.8633
+[0] Done fit-riva-plain-2-42 in 12.3 min
+
+##### RIVA, second reader of CytoIO, reading: 3 jobs, 3.5 h so far, 2026-12-31 11:07 UTC
+[1] Start read-riva-plain-full-0-42
+[0] Start read-riva-plain-full-1-42
+[1] Done read-riva-plain-full-0-42 in 3.8 min
+[1] Start read-riva-plain-full-2-42
+[0] Done read-riva-plain-full-1-42 in 4.0 min
+[1] Done read-riva-plain-full-2-42 in 3.9 min
+
+##### RIVA with cells split at random: 1 jobs, 3.6 h so far, 2026-12-31 11:14 UTC
+[0] Start prep-rivarandom
+[0] Done prep-rivarandom in 0.0 min
+
+##### RIVA, random split, training: 3 jobs, 3.6 h so far, 2026-12-31 11:14 UTC
+[1] Start fit-rivarandom-inside-0-42
+[0] Start fit-rivarandom-inside-1-42
+[0] Fit mixed inside 1 42 last loss 1.7137
+[0] Done fit-rivarandom-inside-1-42 in 23.2 min
+[0] Start fit-rivarandom-inside-2-42
+[1] Fit mixed inside 0 42 last loss 1.7276
+[1] Done fit-rivarandom-inside-0-42 in 24.1 min
+[0] Fit mixed inside 2 42 last loss 1.636
+[0] Done fit-rivarandom-inside-2-42 in 23.1 min
+
+##### RIVA, random split, reading: 3 jobs, 4.4 h so far, 2026-12-31 12:01 UTC
+[1] Start read-rivarandom-inside-full-0-42
+[0] Start read-rivarandom-inside-full-1-42
+[1] Done read-rivarandom-inside-full-0-42 in 3.7 min
+[1] Start read-rivarandom-inside-full-2-42
+[0] Done read-rivarandom-inside-full-1-42 in 4.0 min
+[1] Done read-rivarandom-inside-full-2-42 in 3.9 min
+
+##### RIVA and APCData together: 1 jobs, 4.5 h so far, 2026-12-31 12:08 UTC
+[0] Start prep-all
+[0] Pool of 18794 cells {'riva': np.int64(15215), 'apc': np.int64(3579)}
+[0] Done prep-all in 0.3 min
+
+##### All data together, training: 3 jobs, 4.5 h so far, 2026-12-31 12:09 UTC
+[0] Start fit-all-inside-0-42
+[1] Start fit-all-inside-1-42
+[0] Fit mixed inside 0 42 last loss 1.5155
+[0] Done fit-all-inside-0-42 in 28.6 min
+[0] Start fit-all-inside-2-42
+[1] Fit mixed inside 1 42 last loss 1.4173
+[1] Done fit-all-inside-1-42 in 29.6 min
+[0] Fit mixed inside 2 42 last loss 1.4842
+[0] Done fit-all-inside-2-42 in 28.6 min
+
+##### All data together, reading: 3 jobs, 5.5 h so far, 2026-12-31 13:06 UTC
+[1] Start read-all-inside-full-0-42
+[0] Start read-all-inside-full-1-42
+[1] Done read-all-inside-full-0-42 in 4.6 min
+[1] Start read-all-inside-full-2-42
+[0] Done read-all-inside-full-1-42 in 4.9 min
+[1] Done read-all-inside-full-2-42 in 4.7 min
+
+##### First look
+apc: reader alone, accuracy by run {42: 79.91, 137: 79.35, 2026: 79.55}
+sip: reader alone, accuracy by run {42: 96.77, 137: 96.8, 2026: 96.8}

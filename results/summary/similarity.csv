@@ -1,0 +1,4 @@
+dataset,model,flagged,remaining,correct,accuracy_pct
+RIVA,CytoMenu,0,15215,10844,71.27
+APCData,CytoMenu,17,3562,2628,73.78
+SIPaKMeD,Reader,241,3411,3301,96.78

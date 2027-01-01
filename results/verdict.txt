@@ -1,0 +1,4 @@
+Rule fixed before the run: the interval of the gain lies above 0 and cells that differ lose less than 2 points.
+RIVA: gain +0.37 [-0.21, +0.98], cells that differ -0.57 [-1.79, +0.53]. NOT PASSED
+APCData: gain +0.87 [-0.25, +2.15], cells that differ +1.23 [-0.51, +2.99]. NOT PASSED
+RIVA (small reader): gain +2.41 [+1.21, +3.93], cells that differ +2.67 [-0.03, +6.18]. PASSED

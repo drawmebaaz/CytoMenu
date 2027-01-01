@@ -1,0 +1,5 @@
+kind,cell,sentence
+Right,im_Dyskeratotic/081_05.bmp,"Abnormal (97%), mostly because of the outer cell and the nucleus. Kind: Dyskeratotic (75%). The outer cell adds most (+21 points). The nucleus fills 12% of the cell."
+Right,im_Metaplastic/086_01.bmp,"Normal (99%), mostly because of the nucleus and the surroundings. Kind: Metaplastic (98%). The nucleus adds most (+21 points). The nucleus fills 11% of the cell."
+Right,im_Koilocytotic/198_01.bmp,"Abnormal (99%), mostly because of the ring around the nucleus and the surroundings. Kind: Koilocytotic (100%). The ring around the nucleus adds most (+13 points). The nucleus fills 19% of the cell."
+Wrong,im_Koilocytotic/005_02.bmp,"Normal (87%), mostly because of the ring around the nucleus and the outer cell. Kind: Superficial-Intermediate (94%). The outer cell adds most (+22 points). The nucleus fills 9% of the cell."

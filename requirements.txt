@@ -1,0 +1,8 @@
+-r requirements-audit.txt
+scipy
+scikit-learn
+matplotlib
+opencv-python-headless
+torch
+torchvision
+timm

@@ -1,0 +1,5 @@
+data,cells,accuracy,low,high,macro_F1,mean_recall,one_vs_rest_accuracy,abnormal_called_normal,folds
+"RIVA, patients apart",15215,64.36,58.9,69.3,34.6,36.5,89.82,1332.0,60.53 63.54 69.05
+"APCData, filename groups apart",3579,70.97,66.4,75.76,43.15,43.47,90.32,62.0,69.23 73.28 70.41
+"RIVA, cells split at random",15215,80.22,79.59,80.86,68.11,73.9,94.35,535.0,81.70 79.55 79.41
+"SIPaKMeD, photographs apart",3652,94.17,92.6,95.5,94.15,94.17,97.67,,95.21 93.62 93.68
